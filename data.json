@@ -923,6 +923,17 @@
    "fri": false,
    "sun": false,
    "notes": ""
+  },
+  {
+   "name": "Wall Side ",
+   "side": "Bride",
+   "group": "Family",
+   "n": 8,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
   }
  ],
  "party": [
