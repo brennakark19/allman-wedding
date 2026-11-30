@@ -165,7 +165,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:0 16px 40px;fo
 .savebar .btn{background:transparent;color:#f6f0e8;border-color:#5b5350}
 .savebar .btn.pri{background:#d9b46c;border-color:#d9b46c;color:#1d1a19}
 .intro{position:fixed;inset:0;z-index:60;background:#55573a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:#f3ede2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer;transition:opacity .9s ease,visibility .9s}
-.intro.gone{opacity:0;visibility:hidden}
+.intro.gone{opacity:0;visibility:hidden}.intro[hidden]{display:none}
 .intro .caps{font-size:13px;color:#e6dfcf}
 .intro .script{font-family:"Pinyon Script",cursive;font-size:clamp(56px,10vw,104px);line-height:1;margin:10px 0 26px}
 .env{position:relative;width:min(340px,78vw);aspect-ratio:1.45;perspective:900px}
