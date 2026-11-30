@@ -1,18 +1,20 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Allman Wedding</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Allman Wedding</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"><style>
 /* VOICE elegant winter occasion, quiet and grown-up, with working tools behind each tab
    IDEA an engraved wedding program on heavy white card: fine rules, generous margins, serif numerals
    PICTURE full-bleed photograph of the snowy church at dusk, gently falling snow, countdown set in the corner
    COLOUR snow white ground, ink, burgundy velvet lead, evergreen support, candlelight gold accent; night is deep pine-black
    TYPE Cormorant Garamond (display, numerals) + Jost (text)
    LAYOUT slim top bar with tabs; hero photo band on Overview; each tab one calm full-width page; stacks below 600px */
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0f1313);--card:light-dark(#ffffff,#161b1b);--ink:light-dark(#1d1a19,#ece6de);--mute:light-dark(#77706b,#9d968f);--line:light-dark(#e6e0d6,#2a3130);--burg:light-dark(#5e1624,#d77a88);--burgbg:light-dark(#f3e6e7,#331a1f);--pine:light-dark(#24443a,#86c0a6);--pinebg:light-dark(#e6efea,#172a24);--gold:light-dark(#9a7330,#d9b46c);--goldbg:light-dark(#f5eddc,#2e2717)}
+:root{color-scheme:light dark;--bg:light-dark(#eeeae3,#141311);--card:light-dark(#f8f6f1,#1c1a17);--ink:light-dark(#2a2623,#ece6de);--mute:light-dark(#7a726a,#a39b92);--line:light-dark(#d9d2c6,#33302b);--olive:light-dark(#5a5c3a,#a9ab7e);--burg:light-dark(#5e1624,#d77a88);--burgbg:light-dark(#f3e6e7,#331a1f);--pine:light-dark(#24443a,#86c0a6);--pinebg:light-dark(#e6efea,#172a24);--gold:light-dark(#9a7330,#d9b46c);--goldbg:light-dark(#f5eddc,#2e2717)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;font-weight:400;overflow-x:clip}
+body{margin:0;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .25 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;font-weight:400;overflow-x:clip}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em;text-wrap:balance}
-h2{font-size:clamp(38px,5vw,56px)}
+h2{font-family:"Pinyon Script","Cormorant Garamond",cursive;font-weight:400;font-size:clamp(52px,7vw,84px);line-height:1;letter-spacing:0}
+.eyebrow{font-family:"Cormorant Garamond",serif;text-transform:uppercase;letter-spacing:.32em;font-size:13px;font-weight:600;color:var(--mute);margin:0 0 6px}
+.caps{text-transform:uppercase;letter-spacing:.28em;font-family:"Cormorant Garamond",serif;font-weight:600}
 h3{font-size:26px}
 button,input,select,textarea{font:inherit;color:inherit}
 a{color:var(--burg)}
@@ -25,8 +27,8 @@ select{appearance:none;-webkit-appearance:none;cursor:pointer}
 input[type=checkbox]{width:20px;height:20px;accent-color:var(--burg)}
 .top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar1{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
-.brand{flex:none;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;color:var(--ink);text-decoration:none;line-height:1}
-.brand b{font-weight:500;color:var(--burg);font-style:normal}
+.brand{flex:none;font-family:"Pinyon Script",cursive;font-size:32px;color:var(--ink);text-decoration:none;line-height:1}
+.brand b{font-weight:400;color:var(--burg)}
 .spacer{flex:1}
 .mode{flex:none;font-size:14px;color:var(--mute);white-space:nowrap}
 .btn{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 18px;min-height:44px;cursor:pointer;font-size:15px;font-weight:500;white-space:nowrap}
@@ -34,17 +36,24 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--burg)}
 .btn.pri{background:var(--burg);border-color:var(--burg);color:#fff}
 .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:0 max(5vw,16px)}
 .tabs::-webkit-scrollbar{display:none}
-.tabs a{flex:none;padding:10px 14px 12px;color:var(--mute);text-decoration:none;font-size:15px;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a{flex:none;padding:10px 14px 12px;color:var(--mute);text-decoration:none;font-family:"Cormorant Garamond",serif;font-weight:600;text-transform:uppercase;letter-spacing:.2em;font-size:13px;border-bottom:2px solid transparent;white-space:nowrap}
 .tabs a:hover{color:var(--ink)}
 .tabs a[aria-current=page]{color:var(--ink);border-color:var(--burg)}
 .hero{position:relative;height:clamp(440px,70vh,720px);overflow:hidden;background:#151a20;color:#fbf7f1}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 32%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,14,20,.15) 0%,rgba(12,14,20,.2) 45%,rgba(12,14,20,.82) 100%)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 32%;filter:grayscale(1) contrast(1.08) brightness(.82)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(10,10,10,.25),rgba(10,10,10,.7))}
 .snow{position:absolute;inset:0;z-index:1;pointer-events:none}
 .snow i{position:absolute;top:-10px;width:4px;height:4px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
 @keyframes fall{to{transform:translate3d(30px,760px,0)}}
 @media(prefers-reduced-motion:reduce){.snow{display:none}}
-.hero-in{position:absolute;z-index:2;left:max(5vw,16px);right:max(5vw,16px);bottom:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.hero-in{position:absolute;z-index:2;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 16px}
+.hero .script{font-family:"Pinyon Script",cursive;font-size:clamp(64px,11vw,140px);line-height:1;margin:6px 0 4px;color:#fbf7f1}
+.hero .caps{font-size:clamp(12px,1.4vw,15px);color:#ebe3d8}
+.rule{width:72px;height:1px;background:rgba(255,255,255,.55);margin:22px auto}
+.cdgrid{display:flex;gap:clamp(18px,4vw,44px);justify-content:center;margin-top:6px}
+.cdgrid div{display:flex;flex-direction:column;align-items:center}
+.cdgrid b{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1;color:#fbf7f1;font-variant-numeric:tabular-nums}
+.cdgrid span{text-transform:uppercase;letter-spacing:.28em;font-size:11px;color:#d9cfc2;margin-top:6px;font-family:"Cormorant Garamond",serif;font-weight:600}
 .kick{font-size:16px;letter-spacing:.02em;color:#e9dfd4;margin:0 0 10px}
 .hero h1{font-size:clamp(52px,7.6vw,104px);font-weight:400;line-height:.95}
 .hero h1 em{font-style:italic;color:#f0d9a4}
@@ -60,6 +69,10 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--burg)}
 .fig1+.fig1{padding-left:20px;border-left:1px solid var(--line)}
 .fig1 b{display:block;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--burg);white-space:nowrap}
 .fig1 span{font-size:14px;color:var(--mute)}
+.stamp{background:var(--card);padding:var(--h);text-align:center;--h:7px;-webkit-mask:radial-gradient(circle var(--h) at var(--h) var(--h),#0000 98%,#000) calc(-1*var(--h)) calc(-1*var(--h))/calc(2*var(--h)) calc(2*var(--h)),linear-gradient(#000 0 0) content-box;mask:radial-gradient(circle var(--h) at var(--h) var(--h),#0000 98%,#000) calc(-1*var(--h)) calc(-1*var(--h))/calc(2*var(--h)) calc(2*var(--h)),linear-gradient(#000 0 0) content-box;position:relative}
+.stampin{border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-7px;padding:clamp(28px,4vw,52px)}
+.stamp .script{font-family:"Pinyon Script",cursive;font-size:clamp(48px,6vw,72px);color:var(--burg);line-height:1;margin:0 0 10px}
+.stamp p.quote{margin:0 auto;max-width:34ch}
 .ov{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px)}
 .ov h3{margin-bottom:12px}
 .quote{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,2.6vw,32px);line-height:1.3;font-style:italic;margin:0 0 26px}
@@ -72,7 +85,8 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--burg)}
 .sw i{width:38px;height:38px;border-radius:50%;border:1px solid var(--line)}
 .gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
 .ph{flex:0 0 clamp(220px,26vw,320px);scroll-snap-align:start;margin:0;display:flex;flex-direction:column}
-.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:2px;background:var(--line)}
+.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--line);filter:grayscale(1) contrast(1.05);transition:filter .6s}
+.ph:hover img{filter:none}
 .ph figcaption{display:flex;align-items:center;gap:2px;margin-top:6px}
 .ph figcaption input{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:19px;padding-left:0}
 .ph.add{align-items:center;justify-content:center;text-align:center;gap:8px;padding:24px;aspect-ratio:4/5;border:1px dashed var(--line);cursor:pointer;color:var(--mute)}
@@ -150,6 +164,23 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:0 16px 40px;fo
 .savebar[hidden]{display:none}
 .savebar .btn{background:transparent;color:#f6f0e8;border-color:#5b5350}
 .savebar .btn.pri{background:#d9b46c;border-color:#d9b46c;color:#1d1a19}
+.intro{position:fixed;inset:0;z-index:60;background:#55573a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:#f3ede2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;cursor:pointer;transition:opacity .9s ease,visibility .9s}
+.intro.gone{opacity:0;visibility:hidden}
+.intro .caps{font-size:13px;color:#e6dfcf}
+.intro .script{font-family:"Pinyon Script",cursive;font-size:clamp(56px,10vw,104px);line-height:1;margin:10px 0 26px}
+.env{position:relative;width:min(340px,78vw);aspect-ratio:1.45;perspective:900px}
+.env .back{position:absolute;inset:0;background:#efe9dc;border-radius:3px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.env .letter{position:absolute;left:7%;right:7%;top:8%;bottom:8%;background:#fbf8f2;display:flex;align-items:center;justify-content:center;font-family:"Pinyon Script",cursive;font-size:clamp(26px,5vw,36px);color:#5e1624;opacity:0;transition:transform 1s .5s ease,opacity .3s .45s}
+.env .front{position:absolute;inset:0;background:linear-gradient(to top right,#e6dfd0 50%,transparent 50.2%) left/50.2% 100% no-repeat,linear-gradient(to top left,#e3dccd 50%,transparent 50.2%) right/50.2% 100% no-repeat;border-radius:3px}
+.env .flap{position:absolute;left:0;right:0;top:0;height:58%;background:#ddd5c4;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s ease;z-index:3}
+.seal{position:absolute;left:50%;top:58%;width:74px;height:74px;transform:translate(-50%,-50%);z-index:4;transition:opacity .4s}
+.env{transition:transform .7s ease}
+.intro.open .env{transform:translateY(90px)}
+.intro.open .flap{transform:rotateX(180deg);z-index:0}
+.intro.open .seal{opacity:0}
+.intro.open .letter{transform:translateY(-46%);opacity:1}
+.intro .tap{margin-top:30px;font-size:12px;color:#d6cfbf}
+@media(prefers-reduced-motion:reduce){.env .flap,.env .letter,.intro{transition:none}}
 .modal{position:fixed;inset:0;z-index:50;background:rgba(15,12,12,.55);display:grid;place-items:center;padding:16px}
 .modal[hidden]{display:none}
 .mbox{background:var(--card);color:var(--ink);max-width:540px;width:100%;border-radius:8px;padding:28px;max-height:calc(100vh - 32px);overflow:auto}
@@ -161,7 +192,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:0 16px 40px;fo
 .err{color:#b3261e;font-size:14px;min-height:1.2em}
 @media(max-width:900px){.days,.sides,.ov,.bgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.hero-in{grid-template-columns:minmax(0,1fr)}.cd{text-align:left}.mode{display:none}.tl li{grid-template-columns:minmax(0,1fr) 44px}.tl .when,.tl .task{grid-column:1/-1}.cat{grid-template-columns:7.5em minmax(0,1fr) 5em}.fig1+.fig1{border-left:0;padding-left:0}.fig1{border-bottom:1px solid var(--line)}.brand{font-size:22px}}
-</style></head><body><div id="app"></div><div class="savebar" id="savebar" hidden></div><div class="modal" id="modal" hidden></div><script>
+</style></head><body><div id="app"></div><div class="savebar" id="savebar" hidden></div><div class="modal" id="modal" hidden></div><div class="intro" id="intro" hidden role="button" tabindex="0" aria-label="Open the invitation"><p class="caps">You have mail from</p><p class="script">The Allmans</p><div class="env"><div class="back"></div><div class="letter">December 2028</div><div class="front"></div><div class="flap"></div><svg class="seal" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4c6 0 9 5 15 6s11-2 15 3 2 10 5 15 8 8 7 14-6 8-6 14 4 11 0 16-10 3-15 6-7 9-13 11-10-3-16-2-11 5-16 1-2-10-6-15-10-6-11-12 4-9 4-15-6-10-3-15 9-4 13-8 5-9 11-11 9 3 15 2 10-6 16-6z" fill="#6b1a28"/><circle cx="50" cy="50" r="30" fill="none" stroke="#8c2e3c" stroke-width="2"/><text x="50" y="64" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="40" fill="#e9c9b4">A</text></svg></div><p class="caps tap">Click to open</p></div><script>
 {
 const OWNER='brennakark19',REPO='allman-wedding',API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/`;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -189,47 +220,50 @@ const heads=()=>S.guests.reduce((s,g)=>s+(+g.n||0),0);
 const img=u=>String(u||'').split('/').pop();
 function dayLabel(off){const d=new Date((S.info.date||'2028-12-09')+'T12:00:00');if(isNaN(d))return '';d.setDate(d.getDate()+off);return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}
 function days(){const d=new Date((S.info.date||'')+'T13:00:00');return isNaN(d)?'':Math.max(0,Math.ceil((d-Date.now())/864e5)).toLocaleString('en-US')}
+function parts(){const d=new Date((S.info.date||'')+'T13:00:00');let ms=isNaN(d)?0:Math.max(0,d-Date.now());const D=Math.floor(ms/864e5);ms-=D*864e5;const H=Math.floor(ms/36e5);ms-=H*36e5;const M=Math.floor(ms/6e4);const Sx=Math.floor((ms-M*6e4)/1e3);return [[D,'Days'],[H,'Hours'],[M,'Minutes'],[Sx,'Seconds']]}
+const cdHTML=()=>parts().map(([v,l])=>`<div><b>${String(v).padStart(2,'0')}</b><span>${l}</span></div>`).join('');
+setInterval(()=>{const g=document.getElementById('cdgrid');if(g)g.innerHTML=cdHTML()},1000);
 function longDate(){const d=new Date((S.info.date||'')+'T12:00:00');return isNaN(d)?'December 2028':d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
 function top(){const t=tab();return `<header class="top"><div class="bar1"><a class="brand" href="#overview">The <b>Allman</b> Wedding</a><span class="spacer"></span><span class="mode">${editing?'Editing':''}</span>${editing?`<button class="btn" data-act="done">Done editing</button>`:`<button class="btn" data-act="edit">Edit</button>`}</div><nav class="tabs" aria-label="Sections">${TABS.map(([h,l])=>`<a href="#${h}" ${h===t?'aria-current="page"':''}>${l}</a>`).join('')}</nav></header>`}
 function snow(){let s='',r=11;const rnd=()=>(r=r*16807%2147483647)/2147483647;for(let i=0;i<46;i++){const x=(rnd()*100).toFixed(1),sz=(2+rnd()*3).toFixed(1),d=(9+rnd()*10).toFixed(1),dl=(-rnd()*18).toFixed(1);s+=`<i style="left:${x}%;width:${sz}px;height:${sz}px;animation-duration:${d}s;animation-delay:${dl}s;opacity:${(.35+rnd()*.5).toFixed(2)}"></i>`}return `<div class="snow" aria-hidden="true">${s}</div>`}
 function figs(){const t=total(),done=S.timeline.filter(x=>x.status==='Done').length,wp=S.party.filter(p=>p.side!=='bach').length;
  return `<div class="figs" id="figs"><div class="fig1"><b>${money(t)}</b><span>planned of a ${money(S.budget.target)} budget</span></div><div class="fig1"><b>${heads()}</b><span>guests listed of ${esc(S.budget.guests)}</span></div><div class="fig1"><b>${done} of ${S.timeline.length}</b><span>planning steps done</span></div><div class="fig1"><b>${wp}</b><span>in the wedding party</span></div></div>`}
 function overview(){const hero=S.info.heroImage||'02-snowy-church.jpg';const nxt=S.timeline.filter(t=>t.status!=='Done').slice(0,5);
- return `<section class="hero">${hero?`<img src="${esc(img(hero))}" alt="Snowy church at dusk">`:''}${snow()}<div class="hero-in"><div><p class="kick">${esc(longDate())}, Petoskey, Michigan</p><h1>The Allman <em>Wedding</em></h1><p class="sub">St. Francis Xavier, then Gypsy Distillery in Bay Harbor. A snowy weekend up north.</p></div><div class="cd"><b id="cdn">${days()}</b><span>days to go</span></div></div></section>
- <div class="page">${figs()}<div class="ov"><div><p class="quote">${esc(S.vision.summary)}</p><h3>The plan</h3><p class="lede" style="margin-top:0">${esc(S.info.dateNote)}</p><label class="edonly" style="display:block;margin-top:16px;font-size:14px;color:var(--mute)">Target date${inp('info.date',S.info.date,'','Target date','type="date" style="max-width:220px;border-color:var(--line)"')}</label><a class="go" href="#weekend">See the weekend schedule →</a></div>
+ return `<section class="hero">${hero?`<img src="${esc(img(hero))}" alt="Snowy church at dusk">`:''}${snow()}<div class="hero-in"><p class="caps">Together with their families</p><p class="script">The Allmans</p><p class="caps">${esc(longDate())}</p><p class="caps" style="margin-top:6px">Petoskey and Bay Harbor, Michigan</p><div class="rule"></div><div class="cdgrid" id="cdgrid">${cdHTML()}</div></div></section>
+ <div class="page">${figs()}<div class="ov"><div><div class="stamp"><div class="stampin"><p class="eyebrow">Welcome</p><p class="script">Our winter wedding</p><p class="quote">${esc(S.vision.summary)}</p></div></div><h3 style="margin-top:34px">The plan</h3><p class="lede" style="margin-top:0">${esc(S.info.dateNote)}</p><label class="edonly" style="display:block;margin-top:16px;font-size:14px;color:var(--mute)">Target date${inp('info.date',S.info.date,'','Target date','type="date" style="max-width:220px;border-color:var(--line)"')}</label><a class="go" href="#weekend">See the weekend schedule →</a></div>
  <div class="next"><h3>Up next</h3><ul>${nxt.map(t=>`<li><em>${esc(t.when)}</em><span>${esc(t.task)}</span></li>`).join('')||'<li><span>Everything is done.</span></li>'}</ul><a class="go" href="#timeline">Full timeline →</a></div></div></div>`}
-function vision(){const v=S.vision;return `<div class="page"><div class="head"><div><h2>The vision</h2><p class="lede">${esc(v.summary)}</p></div><div class="galnav"><button class="btn" data-act="gal" data-d="-1" aria-label="Previous photos">←</button><button class="btn" data-act="gal" data-d="1" aria-label="Next photos">→</button></div></div>
+function vision(){const v=S.vision;return `<div class="page"><div class="head"><div><p class="eyebrow">The aesthetic</p><h2>Our vision</h2><p class="lede">${esc(v.summary)}</p></div><div class="galnav"><button class="btn" data-act="gal" data-d="-1" aria-label="Previous photos">←</button><button class="btn" data-act="gal" data-d="1" aria-label="Next photos">→</button></div></div>
  <div class="pal">${v.palette.map(p=>`<div class="sw"><i style="background:${/^#[0-9a-f]{3,8}$/i.test(p.hex)?p.hex:'#ccc'}"></i><span>${esc(p.name)}</span></div>`).join('')}</div>
  <div class="gal" id="gal" tabindex="0">${S.inspo.map((im,i)=>`<figure class="ph"><img src="${esc(img(im.url))}" alt="${esc(im.caption)}" loading="lazy"><figcaption>${inp(`inspo.${i}.caption`,im.caption,'','Caption')}${del('inspo',i)}</figcaption></figure>`).join('')}<label class="ph add edonly"><strong>Add photos</strong><span>JPG or PNG, up to 8 MB each</span><input type="file" id="up" accept="image/jpeg,image/png,image/webp" multiple hidden></label></div>
  <div class="looks">${v.looks.map((l,i)=>`<div class="look">${inp(`vision.looks.${i}.el`,l.el,'','Heading')}${ta(`vision.looks.${i}.text`,l.text,'Details')}</div>`).join('')}</div></div>`}
-function weekend(){return `<div class="page"><div class="head"><div><h2>The wedding weekend</h2><p class="lede">Draft times around the church's noon to 2 PM ceremony window and Gypsy's 11 PM close, plus the after-party hour.</p></div></div>
+function weekend(){return `<div class="page"><div class="head"><div><p class="eyebrow">Order of events</p><h2>The weekend</h2><p class="lede">Draft times around the church's noon to 2 PM ceremony window and Gypsy's 11 PM close, plus the after-party hour.</p></div></div>
  <div class="days">${S.weekend.map((d,di)=>`<div class="day ${d.offset===0?'main':''}"><h3>${esc(d.day)} <small>${esc(dayLabel(d.offset))}</small></h3>${d.items.map((e,i)=>`<div class="ev"><div class="t">${inp(`weekend.${di}.items.${i}.time`,e.time,'','Time')}</div><div class="w">${ta(`weekend.${di}.items.${i}.what`,e.what,'What')}${inp(`weekend.${di}.items.${i}.where`,e.where,'','Where')}</div>${del(`weekend.${di}.items`,i)}</div>`).join('')}${add('addev','Add to '+esc(d.day),`data-d="${di}"`)}</div>`).join('')}</div></div>`}
 function bsum(){const t=total(),tg=+S.budget.target||0,left=tg-t,pct=tg?Math.min(100,t/tg*100):0;
  return `<div class="big">${money(t)}</div><p class="bsub">${left>=0?money(left)+' under':money(-left)+' over'} the ${money(tg)} budget</p><div class="meter ${left<0?'over':''}"><i style="width:${pct.toFixed(1)}%"></i></div><div class="mrow"><span>${pct.toFixed(0)}% of budget</span><span>${money(S.budget.items.reduce((s,it)=>s+(it.paid?(+it.actual||est(it)):0),0))} paid so far</span></div>
  <div class="knobs"><label>Budget ($)${inp('budget.target',S.budget.target,'n','Budget')}</label><label>Guests${inp('budget.guests',S.budget.guests,'n','Guests')}</label><label>Open bar hours (5 min)${inp('budget.barHours',S.budget.barHours,'n','Bar hours')}</label><label>After-party hours${inp('budget.afterHours',S.budget.afterHours,'n','After-party hours')}</label></div>`}
 function cats(){const sums=CATS.map(c=>[c,S.budget.items.filter(i=>i.cat===c).reduce((s,i)=>s+est(i),0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);const mx=Math.max(1,...sums.map(x=>x[1]));
  return `<h3 style="margin-bottom:10px">Where the money goes</h3>${sums.map(([c,v])=>`<div class="cat"><span>${esc(c)}</span><div class="barx"><i style="width:${(v/mx*100).toFixed(1)}%"></i></div><b>${money(v)}</b></div>`).join('')}<p class="mrow" style="margin-top:12px"><span>Green figures are worked out from guests and hours. The rest are placeholders until quotes come in.</span></p>`}
-function budget(){return `<div class="page"><div class="head"><div><h2>Budget</h2><p class="lede">Change guests or hours and every worked-out line updates.</p></div></div><div class="bgrid"><div id="bsum">${bsum()}</div><div id="cats">${cats()}</div></div>
+function budget(){return `<div class="page"><div class="head"><div><p class="eyebrow">The numbers</p><h2>Budget</h2><p class="lede">Change guests or hours and every worked-out line updates.</p></div></div><div class="bgrid"><div id="bsum">${bsum()}</div><div id="cats">${cats()}</div></div>
  <div class="scroll"><table class="bt"><thead><tr><th>Item</th><th>Category</th><th class="num">Estimate</th><th class="num">Actual</th><th>Paid</th><th>Note</th><th></th></tr></thead><tbody>${S.budget.items.map((it,i)=>`<tr><td>${inp(`budget.items.${i}.name`,it.name,'','Item')}</td><td>${sel(`budget.items.${i}.cat`,CATS,it.cat)}</td><td class="num">${it.calc&&it.calc!=='venue'?`<span class="calc" data-calc="${i}">${money(est(it))}</span>${it.calc==='perGuest'?`<span class="rate">$${inp(`budget.items.${i}.rate`,it.rate,'n','Per guest')}/guest</span>`:''}`:inp(`budget.items.${i}.est`,editing?it.est:money(it.est),editing?'n':'','Estimate')}</td><td class="num">${inp(`budget.items.${i}.actual`,it.actual==null?'':(editing?it.actual:money(it.actual)),editing?'n':'','Actual')}</td><td class="c">${chk(`budget.items.${i}.paid`,it.paid)}</td><td>${inp(`budget.items.${i}.note`,it.note,'','Note')}</td><td>${del('budget.items',i)}</td></tr>`).join('')}</tbody></table></div>${add('addbud','Add budget item')}</div>`}
 function timeline(){const done=S.timeline.filter(x=>x.status==='Done').length,n=S.timeline.length;
- return `<div class="page"><div class="head"><div><h2>Planning timeline</h2><p class="lede">${done} of ${n} steps done, from now to the week of.</p></div><label class="toggle"><input type="checkbox" id="openonly" ${openOnly?'checked':''}> Hide finished</label></div>
+ return `<div class="page"><div class="head"><div><p class="eyebrow">Countdown to December</p><h2>Timeline</h2><p class="lede">${done} of ${n} steps done, from now to the week of.</p></div><label class="toggle"><input type="checkbox" id="openonly" ${openOnly?'checked':''}> Hide finished</label></div>
  <ul class="tl">${S.timeline.map((t,i)=>openOnly&&t.status==='Done'?'':`<li class="${t.status==='Done'?'done':''}"><div class="when">${inp(`timeline.${i}.when`,t.when,'','When')}</div><div class="task">${inp(`timeline.${i}.task`,t.task,'','Task')}${inp(`timeline.${i}.note`,t.note,'','Note')}</div>${sel(`timeline.${i}.status`,STATUS,t.status,'pill s-'+slug(t.status))}${del('timeline',i)}</li>`).join('')}</ul>${add('addtask','Add a step')}</div>`}
 function gfigs(){const g=S.guests,sum=f=>g.filter(f).reduce((s,x)=>s+(+x.n||0),0);return [[heads(),'people listed'],[sum(x=>x.rsvp==='Yes'),'RSVP yes'],[sum(x=>x.fri),'Friday dinner + bonfire'],[sum(x=>x.sun),'Sunday brunch'],[sum(x=>x.hotel),'need a hotel']].map(([v,l])=>`<div class="fig1"><b>${v}</b><span>${l}</span></div>`).join('')}
 function grows(){const ql=q.toLowerCase();const rows=S.guests.map((g,i)=>[g,i]).filter(([g])=>!ql||[g.name,g.notes,g.group,g.side].join(' ').toLowerCase().includes(ql));
  if(!rows.length)return `<tr><td colspan="10" class="empty">No guests match.</td></tr>`;
  return rows.map(([g,i])=>`<tr><td>${inp(`guests.${i}.name`,g.name,'','Name or household')}</td><td>${sel(`guests.${i}.side`,SIDES,g.side)}</td><td>${sel(`guests.${i}.group`,GROUPS,g.group)}</td><td class="num">${inp(`guests.${i}.n`,g.n??'','n','#')}</td><td>${sel(`guests.${i}.rsvp`,RSVP,g.rsvp,'pill s-'+slug(g.rsvp))}</td><td class="c">${chk(`guests.${i}.hotel`,g.hotel)}</td><td class="c">${chk(`guests.${i}.fri`,g.fri)}</td><td class="c">${chk(`guests.${i}.sun`,g.sun)}</td><td>${inp(`guests.${i}.notes`,g.notes,'','Notes')}</td><td>${del('guests',i)}</td></tr>`).join('')}
-function guests(){return `<div class="page"><div class="head"><div><h2>Guest list</h2><p class="lede">One row per person or household, with the number of people in #. Planning for ${esc(S.budget.guests)}.</p></div></div>
+function guests(){return `<div class="page"><div class="head"><div><p class="eyebrow">Kindly respond</p><h2>Guest list</h2><p class="lede">One row per person or household, with the number of people in #. Planning for ${esc(S.budget.guests)}.</p></div></div>
  <div class="figs" id="gfigs">${gfigs()}</div><div class="tools"><input id="gq" type="search" placeholder="Search guests" aria-label="Search guests" value="${esc(q)}">${add('addguest','Add guest')}</div>
  <div class="scroll"><table class="gt"><thead><tr><th>Name / household</th><th>Side</th><th>Group</th><th class="num">#</th><th>RSVP</th><th>Hotel</th><th>Fri</th><th>Sun</th><th>Notes</th><th></th></tr></thead><tbody id="grows">${grows()}</tbody></table></div></div>`}
 function party(){const col=(side,title,c)=>{const rows=S.party.map((p,i)=>[p,i]).filter(([p])=>p.side===side);return `<div class="side ${c}"><h3>${title} <small>${rows.length}</small></h3>${rows.map(([p,i])=>`<div class="pm">${inp(`party.${i}.name`,p.name,'','Name')}${sel(`party.${i}.role`,ROLES,p.role)}${del('party',i)}</div>`).join('')}${add('addparty','Add',`data-side="${side}"`)}</div>`};
- return `<div class="page"><div class="head"><div><h2>Wedding party</h2><p class="lede">Steve and John are co-best men. The church also needs at least 2 ushers, lectors and 2 Eucharistic ministers.</p></div></div><div class="sides">${col('her',"Brenna's side",'her')}${col('his','His side','his')}${col('bach','Bachelorette crew','bach')}</div></div>`}
-function vendors(){return `<div class="page"><div class="head"><div><h2>Vendors</h2><p class="lede">Mostly from Gypsy's preferred list.</p></div></div>
+ return `<div class="page"><div class="head"><div><p class="eyebrow">Standing beside us</p><h2>Wedding party</h2><p class="lede">Steve and John are co-best men. The church also needs at least 2 ushers, lectors and 2 Eucharistic ministers.</p></div></div><div class="sides">${col('her',"Brenna's side",'her')}${col('his','His side','his')}${col('bach','Bachelorette crew','bach')}</div></div>`}
+function vendors(){return `<div class="page"><div class="head"><div><p class="eyebrow">The team</p><h2>Vendors</h2><p class="lede">Mostly from Gypsy's preferred list.</p></div></div>
  <div class="scroll"><table class="vt"><thead><tr><th>Category</th><th>Vendor / options</th><th>Status</th><th>Contact</th><th>Notes</th><th></th></tr></thead><tbody>${S.vendors.map((v,i)=>`<tr><td>${inp(`vendors.${i}.cat`,v.cat,'','Category')}</td><td>${inp(`vendors.${i}.name`,v.name,'','Vendor')}</td><td>${sel(`vendors.${i}.status`,VSTAT,v.status,'pill s-'+slug(v.status))}</td><td>${inp(`vendors.${i}.contact`,v.contact,'','Contact')}</td><td>${inp(`vendors.${i}.note`,v.note,'','Notes')}</td><td>${del('vendors',i)}</td></tr>`).join('')}</tbody></table></div>${add('addvendor','Add vendor')}</div>`}
-function notes(){return `<div class="page"><div class="head"><div><h2>Need-to-know</h2><p class="lede">Rules and prices from St. Francis Xavier and Gypsy's venue guides.</p></div></div><div class="notes">${S.notes.map((n,i)=>`<div class="note">${inp(`notes.${i}.topic`,n.topic,'','Topic')}${del('notes',i)}${ta(`notes.${i}.detail`,n.detail,'Details')}</div>`).join('')}</div>${add('addnote','Add note')}</div>`}
+function notes(){return `<div class="page"><div class="head"><div><p class="eyebrow">Good to know</p><h2>Notes</h2><p class="lede">Rules and prices from St. Francis Xavier and Gypsy's venue guides.</p></div></div><div class="notes">${S.notes.map((n,i)=>`<div class="note">${inp(`notes.${i}.topic`,n.topic,'','Topic')}${del('notes',i)}${ta(`notes.${i}.detail`,n.detail,'Details')}</div>`).join('')}</div>${add('addnote','Add note')}</div>`}
 const VIEWS={overview,vision,weekend,budget,timeline,guests,party,vendors,notes};
 function render(keep){const y=keep?window.scrollY:0;document.body.classList.toggle('editing',editing);app.innerHTML=top()+VIEWS[tab()]()+`<footer>December 2028, up north</footer>`;
  app.querySelectorAll('input:not(#gq):not(#openonly):not(#up),select,textarea').forEach(e=>{e.disabled=!editing;if(!editing&&e.tagName==='INPUT'&&e.type!=='checkbox'&&!e.value)e.style.visibility='hidden'});window.scrollTo(0,y)}
-function live(){const f=document.getElementById('figs');if(f)f.outerHTML=figs();const b=document.getElementById('bsum');if(b){const a=document.activeElement,k=a?.dataset?.k;b.innerHTML=bsum();if(k){const n=b.querySelector(`[data-k="${k}"]`);if(n){n.focus();try{n.setSelectionRange(n.value.length,n.value.length)}catch(e){}}}}const c=document.getElementById('cats');if(c)c.innerHTML=cats();document.querySelectorAll('[data-calc]').forEach(el=>el.textContent=money(est(S.budget.items[+el.dataset.calc])));const g=document.getElementById('gfigs');if(g)g.innerHTML=gfigs();const cd=document.getElementById('cdn');if(cd)cd.textContent=days()}
+function live(){const f=document.getElementById('figs');if(f)f.outerHTML=figs();const b=document.getElementById('bsum');if(b){const a=document.activeElement,k=a?.dataset?.k;b.innerHTML=bsum();if(k){const n=b.querySelector(`[data-k="${k}"]`);if(n){n.focus();try{n.setSelectionRange(n.value.length,n.value.length)}catch(e){}}}}const c=document.getElementById('cats');if(c)c.innerHTML=cats();document.querySelectorAll('[data-calc]').forEach(el=>el.textContent=money(est(S.budget.items[+el.dataset.calc])));const g=document.getElementById('gfigs');if(g)g.innerHTML=gfigs();const cg=document.getElementById('cdgrid');if(cg)cg.innerHTML=cdHTML()}
 function showBar(msg,btns=''){bar.innerHTML=`<span>${esc(msg)}</span>${btns}`;bar.hidden=false}
 function markDirty(){dirty=true;showBar('Unsaved changes',`<button class="btn" data-act="discard">Discard</button><button class="btn pri" data-act="save">Save</button>`)}
 const gh=(path,opt={})=>fetch(API+path,{cache:'no-store',...opt,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+token,...(opt.headers||{})}});
@@ -269,6 +303,8 @@ modal.addEventListener('click',e=>{if(e.target===modal)modal.hidden=true});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)modal.hidden=true;if(e.key==='Enter'&&e.target.id==='tok')unlock();if(e.target.id==='gal'&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*.8,behavior:'smooth'})});
 window.addEventListener('hashchange',()=>render(false));
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+const intro=document.getElementById('intro');let seen=false;try{seen=sessionStorage.getItem('aw-open')==='1'}catch(e){}
+if(!seen){intro.hidden=false;const openIt=()=>{if(intro.classList.contains('open'))return;intro.classList.add('open');try{sessionStorage.setItem('aw-open','1')}catch(e){}setTimeout(()=>intro.classList.add('gone'),1700);setTimeout(()=>{intro.hidden=true},2700)};intro.addEventListener('click',openIt);intro.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openIt()}})}
 loadPublic().then(d=>{S=d;render(false)}).catch(()=>{app.innerHTML='<p class="empty page">Couldn’t load the wedding details.</p>'});
 }
 </script></body></html>
