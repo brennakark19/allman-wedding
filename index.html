@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Allman Wedding</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet"><style id="css">
+/* VOICE occasion meets working tool: elegant, hushed, candlelit
+   IDEA a winter wedding weekend program, printed on heavy ivory card, opened onto a snowy Bay Harbor night
+   PICTURE dusk scene: the red-brick church and Gypsy's glowing barn hall in falling snow, with the countdown
+   COLOUR ivory snow ground, burgundy velvet lead, evergreen support, candlelight gold accent; night is deep pine-blue
+   TYPE Marcellus (engraved display) + Figtree
+   LAYOUT hero band (title + countdown over the scene), stat strip, then full-width sections; stacks below 600px */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0f1519);--panel:light-dark(#ffffff,#151d22);--ink:light-dark(#201b1d,#ece6df);--mute:light-dark(#6b6265,#a49c98);--line:light-dark(#e7e0d6,#29333a);--burg:light-dark(#6e1a28,#d0687a);--burgbg:light-dark(#f4e4e6,#3a1c23);--pine:light-dark(#1f4434,#7fbf9f);--pinebg:light-dark(#e3efe8,#17302a);--gold:light-dark(#a87a26,#e2b968);--goldbg:light-dark(#f6ecd6,#3a3020)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{font-size:16px;background:transparent;border:1px solid transparent;border-radius:6px;padding:6px 8px;width:100%}
+input:hover,select:hover,textarea:hover{border-color:var(--line)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:transparent;background:var(--panel)}
+textarea{resize:vertical;min-height:64px;line-height:1.5}
+select{cursor:pointer;appearance:none;-webkit-appearance:none}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--burg);cursor:pointer}
+.nav{position:sticky;top:0;z-index:20;display:flex;gap:18px;align-items:center;padding:10px max(5vw,16px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font-family:Marcellus,serif;font-size:20px;color:var(--burg);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{color:var(--mute);text-decoration:none;padding:8px 10px;border-radius:20px;white-space:nowrap;font-size:15px}
+.links a:hover{color:var(--ink);background:var(--line)}
+.hero{position:relative;background:linear-gradient(180deg,#141f2c 0%,#2b2c40 48%,#5a4152 100%);color:#f6efe6}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:clamp(28px,5vw,56px) max(5vw,16px) 0;position:relative;z-index:2}
+.hero h1{font-size:clamp(40px,6.4vw,76px)}
+.sub{margin:10px 0 14px;font-size:18px;color:#e2d6cc}
+.dl{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:#e2d6cc}
+.dl input{width:auto;color:#fff;border-color:rgba(255,255,255,.28);color-scheme:dark}
+.hnote{max-width:60ch;font-size:15px;color:#cbbdb5;margin:8px 0 0}
+.cd{text-align:right;padding-bottom:6px}
+.cdn{display:block;font-family:Marcellus,serif;font-size:clamp(56px,9vw,112px);line-height:1;color:#f1cf86}
+.cd span:last-child{font-size:16px;color:#e2d6cc}
+.scene{height:clamp(190px,28vw,360px);margin-top:8px}
+.scene svg{display:block;width:100%;height:100%}
+.f{animation:fall linear infinite}
+@keyframes fall{from{transform:translateY(-60px)}to{transform:translateY(460px)}}
+@media(prefers-reduced-motion:reduce){.f{animation:none}html{scroll-behavior:auto}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.stat{background:var(--panel);padding:18px max(2vw,16px)}
+.stat b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:clamp(28px,3.4vw,40px);line-height:1.1;color:var(--burg);white-space:nowrap}
+.stat span{color:var(--mute);font-size:15px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.band:nth-of-type(even){background:var(--panel)}
+.wrap{max-width:1240px;margin:0 auto}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:22px}
+.lede{font-size:18px;max-width:68ch;color:var(--mute);margin:10px 0 0}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:22px;padding:9px 16px;min-height:44px;cursor:pointer;font-weight:600;font-size:15px;white-space:nowrap}
+.btn:hover{border-color:var(--burg);color:var(--burg)}
+.btn.pri{background:var(--burg);border-color:var(--burg);color:#fff}
+.x{border:0;background:none;color:var(--mute);font-size:22px;line-height:1;width:44px;height:44px;cursor:pointer;border-radius:22px;flex:none}
+.x:hover{color:var(--burg);background:var(--burgbg)}
+.pal{display:flex;flex-wrap:wrap;gap:18px;margin:22px 0 26px}
+.sw{display:flex;align-items:center;gap:10px;font-size:15px}
+.sw i{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);box-shadow:inset 0 -6px 10px rgba(0,0,0,.12)}
+.galwrap{position:relative}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.ph{flex:0 0 clamp(210px,24vw,280px);scroll-snap-align:start;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.ph img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--line)}
+.ph figcaption{display:flex;align-items:center;gap:2px;padding:4px}
+.ph.add{align-items:center;justify-content:center;text-align:center;gap:10px;padding:24px;aspect-ratio:4/5.6;cursor:pointer;border-style:dashed;color:var(--mute)}
+.ph.add strong{color:var(--burg);font-size:18px;font-family:Marcellus,serif;font-weight:400}
+.galnav{display:flex;gap:8px}
+.looks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:14px;margin-top:28px}
+.look{border-top:2px solid var(--burg);padding-top:10px}
+.look input{font-family:Marcellus,serif;font-size:20px;padding-left:0}
+.look textarea{padding-left:0;color:var(--mute)}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.day h3{padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.day h3 small{font-family:Figtree,sans-serif;font-size:14px;color:var(--mute)}
+.day.main h3{color:var(--burg)}
+.ev{display:grid;grid-template-columns:6.4em minmax(0,1fr) auto;gap:4px;padding:8px 0;border-bottom:1px dashed var(--line);align-items:start}
+.ev .t input{font-weight:700;color:var(--gold);padding-left:0;white-space:nowrap}
+.ev .w textarea{font-weight:600;min-height:0;resize:none;field-sizing:content}
+.ev .w input:last-child{font-size:14px;color:var(--mute);padding-top:0}
+.add{margin-top:10px}
+.bgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:start;margin-bottom:28px}
+.big{font-family:Marcellus,serif;font-size:clamp(44px,6vw,72px);line-height:1;color:var(--burg)}
+.meter{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin:16px 0 6px;position:relative}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--pine),var(--burg))}
+.meter.over i{background:var(--burg)}
+.mrow{display:flex;justify-content:space-between;font-size:14px;color:var(--mute)}
+.knobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;margin-top:18px}
+.knobs label{font-size:14px;color:var(--mute)}
+.knobs input{border-color:var(--line);margin-top:4px;font-variant-numeric:tabular-nums}
+.cat{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.6em;gap:10px;align-items:center;padding:7px 0;font-size:15px}
+.cat .bar{height:12px;border-radius:6px;background:var(--burgbg)}
+.cat .bar i{display:block;height:100%;border-radius:6px;background:var(--burg)}
+.cat b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);font-size:14px;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap;background:color-mix(in srgb,var(--line) 35%,transparent)}
+td{padding:2px 4px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right}
+td.num input{text-align:right;font-variant-numeric:tabular-nums}
+.calc{display:block;text-align:right;padding:6px 8px;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--pine);font-weight:600}
+.rate{display:flex;align-items:center;justify-content:flex-end;gap:2px;font-size:13px;color:var(--mute);white-space:nowrap;padding-right:8px}
+.rate input{width:4.2em;font-size:15px;text-align:right;padding:2px 4px}
+.bt td:first-child{min-width:19em}.bt td:nth-child(2){min-width:10.5em}.bt td:nth-child(6){min-width:14em}
+.gt td:first-child{min-width:15em}.gt td:nth-child(2){min-width:6.5em}.gt td:nth-child(3){min-width:9.5em}.gt td:nth-child(4){min-width:4.5em}.gt td:nth-child(5){min-width:7.5em}.gt td:nth-child(9){min-width:12em}
+.vt td:first-child{min-width:11em}.vt td:nth-child(2){min-width:22em}.vt td:nth-child(3){min-width:10em}.vt td:nth-child(4),.vt td:nth-child(5){min-width:13em}
+td.c{text-align:center}
+.pill{border-radius:16px;font-size:14px;font-weight:600;padding:6px 12px;text-align:center;border:0}
+.s-todo,.s-notsent,.s-notcontacted{background:var(--line)}
+.s-inprogress,.s-contacted,.s-invited{background:var(--goldbg);color:var(--gold)}
+.s-waiting,.s-quotereceived{background:var(--goldbg);color:var(--gold)}
+.s-done,.s-yes,.s-booked{background:var(--pinebg);color:var(--pine)}
+.s-no{background:var(--burgbg);color:var(--burg)}
+.prog{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.prog .meter{flex:1 1 220px;margin:0}
+.tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr) 9.5em 44px;gap:8px;align-items:start;padding:8px 0;border-bottom:1px solid var(--line)}
+.tl .when input{font-weight:700;color:var(--gold);padding-left:0}
+.tl .task input{font-weight:600}
+.tl .task input:last-child{font-size:14px;color:var(--mute);padding-top:0}
+.tl li.done .task input:first-child{text-decoration:line-through;color:var(--mute)}
+.tl select{margin-top:2px}
+.toggle{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--mute);cursor:pointer}
+.gtools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.gtools input{border-color:var(--line);max-width:320px}
+.sides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.side h3{padding-bottom:8px;border-bottom:2px solid var(--burg);margin-bottom:6px;display:flex;justify-content:space-between;align-items:baseline}
+.side h3 small{font-family:Figtree,sans-serif;font-size:14px;color:var(--mute)}
+.side.his h3{border-color:var(--pine)}
+.side.bach h3{border-color:var(--gold)}
+.pm{display:grid;grid-template-columns:minmax(0,1fr) 10em 44px;gap:4px;align-items:center;border-bottom:1px dashed var(--line)}
+.pm select{font-size:14px;color:var(--mute)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:14px}
+.note{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 10px 6px;display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:start}
+.note input{font-weight:700;color:var(--burg)}
+.note textarea{grid-column:1/-1;color:var(--ink);min-height:90px}
+footer{padding:28px max(5vw,16px) 90px;color:var(--mute);font-size:14px;text-align:center}
+.savebar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:30;display:flex;gap:10px;align-items:center;background:#201b1d;color:#f5efe8;padding:8px 8px 8px 18px;border-radius:30px;box-shadow:0 8px 30px rgba(0,0,0,.25);max-width:calc(100% - 24px);font-size:15px}
+.savebar[hidden]{display:none}
+.savebar .btn{background:transparent;color:#f5efe8;border-color:#5a5154}
+.savebar .btn.pri{background:#c49a45;border-color:#c49a45;color:#201b1d}
+.ph-empty{aspect-ratio:4/5;background:var(--line)}
+.static .x,.static .add,.static [data-act^="add"]{display:none}
+input:disabled,select:disabled,textarea:disabled{opacity:1;color:inherit;-webkit-text-fill-color:currentColor;cursor:default;border-color:transparent}
+.static textarea{field-sizing:content;resize:none;min-height:0}
+.empty{color:var(--mute);padding:14px 4px}
+@media(max-width:900px){.days,.sides{grid-template-columns:minmax(0,1fr)}.bgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero-in{grid-template-columns:minmax(0,1fr)}.cd{text-align:left}.tl li{grid-template-columns:minmax(0,1fr) 44px}.tl .when{grid-column:1/-1}.tl .task{grid-column:1/-1}.tl li select{grid-column:1}.cat{grid-template-columns:7.5em minmax(0,1fr) 5em}.links{display:none}.ev{grid-template-columns:5.6em minmax(0,1fr) auto}.pm{grid-template-columns:minmax(0,1fr) 8.5em 44px}}
+</style></head><body><div id="app"></div><script id="main">
+{
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>(n<0?'-$':'$')+Math.abs(Math.round(n||0)).toLocaleString('en-US');
+const slug=s=>String(s||'').toLowerCase().replace(/[^a-z]/g,'');
+let S=null;
+const CSS=document.getElementById('css').textContent;
+const HEAD='<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Allman Wedding</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">';
+const JS=document.getElementById('main').textContent;
+const app=document.getElementById('app');
+let art=null,assets=null,dirty=false,q='',openOnly=false,undo=null;
+const CATS=['Venue & bar','Food','Music & photo','Decor & flowers','Attire & rings','Party extras','Weekend events','Church & planning'];
+const STATUS=['To do','In progress','Waiting','Done'];
+const RSVP=['Not sent','Invited','Yes','No'];
+const SIDES=['Bride','Groom','Both'];
+const GROUPS=['Family','Wedding party','Friends','Family friends','Work'];
+const VSTAT=['Not contacted','Contacted','Quote received','Booked'];
+const ROLES=['Maid of Honor','Bridesmaid','Best Man','Groomsman','Bachelorette guest','Usher','Lector','Flower girl','Ring bearer'];
+const opts=(l,v)=>l.map(o=>`<option${o===v?' selected':''}>${esc(o)}</option>`).join('');
+const sel=(k,l,v,c='')=>`<select data-k="${k}" class="${c}" aria-label="${esc(k)}">${opts(l,v)}</select>`;
+const inp=(k,v,t='',ph='',a='')=>`<input data-k="${k}" ${t==='n'?'data-t="n" inputmode="decimal"':''} value="${esc(v)}" placeholder="${esc(ph)}" aria-label="${esc(ph||k)}" ${a}>`;
+const chk=(k,v)=>`<input type="checkbox" data-k="${k}" data-t="b" ${v?'checked':''} aria-label="${esc(k)}">`;
+const del=(l,i)=>`<button class="x" data-act="del" data-list="${l}" data-i="${i}" aria-label="Remove">×</button>`;
+const get=p=>p.split('.').reduce((o,k)=>o?.[k],S);
+function setp(p,v){const ks=p.split('.');const last=ks.pop();const o=ks.reduce((o,k)=>o[k],S);o[last]=v}
+function est(it){const b=S.budget,g=+b.guests||0;switch(it.calc){case 'svc':{const v=b.items.find(x=>x.calc==='venue');return Math.round((+v?.est||0)*.18)}case 'bar':return 12*g*(+b.barHours||0)*1.2;case 'apVenue':return 500*(+b.afterHours||0);case 'apBar':return 12*g*(+b.afterHours||0)*1.2;case 'perGuest':return (+it.rate||0)*g;default:return +it.est||0}}
+const total=()=>S.budget.items.reduce((s,it)=>s+est(it),0);
+const heads=()=>S.guests.reduce((s,g)=>s+(+g.n||0),0);
+function dayLabel(off){const d=new Date((S.info.date||'2028-12-09')+'T12:00:00');if(isNaN(d))return '';d.setDate(d.getDate()+off);return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}
+function days(){const d=new Date((S.info.date||'')+'T13:00:00');return isNaN(d)?'':Math.max(0,Math.ceil((d-Date.now())/864e5)).toLocaleString('en-US')}
+function rand(seed){let s=seed;return()=>(s=s*16807%2147483647)/2147483647}
+function scene(){
+ const r=rand(7);let flakes='';for(let i=0;i<70;i++){const x=(r()*1200).toFixed(0),y=(r()*-420).toFixed(0),rad=(1+r()*2.6).toFixed(1),dur=(7+r()*9).toFixed(1),del=(-r()*16).toFixed(1);flakes+=`<g class="f" style="animation-duration:${dur}s;animation-delay:${del}s"><circle cx="${x}" cy="${y}" r="${rad}" fill="#fff" opacity="${(.45+r()*.5).toFixed(2)}"/></g>`}
+ let trees='';const tr=rand(3);[[40,300,1.1],[110,318,.8],[470,312,.9],[530,326,.7],[640,320,.75],[1150,300,1.05],[1090,320,.8],[600,340,.6]].forEach(([x,y,s])=>{trees+=`<g transform="translate(${x} ${y}) scale(${s})"><polygon points="0,-120 -42,-30 42,-30" fill="#183a2f"/><polygon points="0,-90 -52,10 52,10" fill="#1d4537"/><polygon points="0,-120 -14,-92 14,-92" fill="#f4f1ec"/><polygon points="0,-62 -22,-38 22,-38" fill="#eef0f2" opacity=".9"/><rect x="-6" y="10" width="12" height="18" fill="#3b2a22"/></g>`});
+ let lights='';for(let i=0;i<=16;i++){const t=i/16,x=760+t*300,y=196+Math.sin(t*Math.PI)*-6+ (t*(1-t))*40;lights+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="3" fill="#ffd98a"/>`}
+ let win='';[[226,250],[262,250],[298,250],[334,250]].forEach(([x,y])=>{win+=`<path d="M${x} ${y+44}v-30a10 10 0 0 1 20 0v30z" fill="#f2c46d"/>`});
+ return `<svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a0"/><stop offset="1" stop-color="#e9a64b"/></linearGradient><radialGradient id="halo"><stop offset="0" stop-color="#f6c66e" stop-opacity=".45"/><stop offset="1" stop-color="#f6c66e" stop-opacity="0"/></radialGradient></defs>
+ <path d="M0 300 C200 250 380 270 600 250 S1000 240 1200 270 V420 H0Z" fill="#40394d" opacity=".55"/>
+ <ellipse cx="290" cy="270" rx="230" ry="110" fill="url(#halo)"/><ellipse cx="910" cy="260" rx="280" ry="120" fill="url(#halo)"/>
+ <g><rect x="200" y="200" width="180" height="110" fill="#7c3429"/><rect x="200" y="200" width="18" height="110" fill="#5e2620"/><polygon points="190,204 290,150 390,204" fill="#e9e6e2"/><polygon points="190,204 290,150 290,204" fill="#d3d1d0"/>
+ <rect x="150" y="120" width="62" height="190" fill="#8a3b2e"/><rect x="150" y="120" width="14" height="190" fill="#672b22"/><polygon points="146,124 181,10 216,124" fill="#d7d9dc"/><polygon points="146,124 181,10 181,124" fill="#bfc3c8"/><path d="M171 200v-36a10 10 0 0 1 20 0v36z" fill="url(#glow)"/><path d="M174 290v-40a7 7 0 0 1 14 0v40z" fill="#f2c46d"/>${win}<rect x="200" y="196" width="180" height="6" fill="#f4f1ec"/></g>
+ <g><polygon points="700,214 910,120 1120,214" fill="#ece9e4"/><polygon points="700,214 910,120 910,214" fill="#d4d2cf"/><rect x="720" y="210" width="380" height="100" fill="#5b3b28"/><rect x="720" y="210" width="380" height="10" fill="#47301f"/>${[760,820,980,1040].map(x=>`<rect x="${x}" y="238" width="34" height="44" rx="2" fill="url(#glow)"/>`).join('')}<path d="M870 310v-62a40 40 0 0 1 80 0v62z" fill="url(#glow)"/><path d="M910 210v100" stroke="#47301f" stroke-width="3"/>${lights}</g>
+ <path d="M0 318 C160 300 300 312 470 306 S820 296 1000 304 S1140 300 1200 296 V420 H0Z" fill="#f2efea"/><path d="M0 352 C240 340 520 360 760 346 S1080 338 1200 350 V420 H0Z" fill="#e4e3e6"/><path d="M640 420 C700 380 760 350 880 320" stroke="#d2d0d4" stroke-width="16" fill="none" stroke-linecap="round"/>${trees}${flakes}</svg>`}
+function nav(){return `<nav class="nav"><a class="brand" href="#top">The Allman Wedding</a><div class="links">${[['vision','Vision'],['weekend','Weekend'],['budget','Budget'],['timeline','Timeline'],['guests','Guests'],['party','Wedding party'],['vendors','Vendors'],['notes','Notes']].map(([h,t])=>`<a href="#${h}">${t}</a>`).join('')}</div></nav>`}
+function stats(){const t=total(),done=S.timeline.filter(x=>x.status==='Done').length,wp=S.party.filter(p=>p.side!=='bach').length;
+ return `<div class="stat"><b>${money(t)}</b><span>planned of ${money(S.budget.target)}</span></div><div class="stat"><b>${heads()}</b><span>guests listed of ${esc(S.budget.guests)} planned</span></div><div class="stat"><b>${done} / ${S.timeline.length}</b><span>planning tasks done</span></div><div class="stat"><b>${wp}</b><span>in the wedding party</span></div>`}
+function hero(){return `<header class="hero" id="top"><div class="hero-in"><div><h1>The Allman Wedding</h1><p class="sub">St. Francis Xavier, Petoskey, then Gypsy Distillery, Bay Harbor</p><label class="dl">Target date ${inp('info.date',S.info.date,'','Target date','type="date"')}</label><p class="hnote">${esc(S.info.dateNote)}</p></div><div class="cd"><span class="cdn" id="cdn">${days()}</span><span>days to go</span></div></div><div class="scene">${scene()}</div></header><div class="stats" id="stats">${stats()}</div>`}
+const okUrl=u=>/^(https:\/\/|images\/)/.test(u||'');
+function vision(){const v=S.vision;
+ return `<section class="band" id="vision"><div class="wrap"><div class="head"><div><h2>The vision</h2><p class="lede">${esc(v.summary)}</p></div><div class="galnav"><button class="btn" data-act="gal" data-d="-1" aria-label="Previous photos">‹</button><button class="btn" data-act="gal" data-d="1" aria-label="Next photos">›</button></div></div>
+ <div class="pal">${v.palette.map(p=>`<div class="sw"><i style="background:${/^#[0-9a-f]{3,8}$/i.test(p.hex)?p.hex:'#ccc'}"></i><span>${esc(p.name)}</span></div>`).join('')}</div>
+ <div class="gal" id="gal" tabindex="0">${S.inspo.map((im,i)=>`<figure class="ph">${okUrl(im.url)?`<img src="${esc(im.url)}" alt="${esc(im.caption)}" loading="lazy">`:'<div class="ph-empty"></div>'}<figcaption>${inp(`inspo.${i}.caption`,im.caption,'','Caption')}${del('inspo',i)}</figcaption></figure>`).join('')}
+ </div>
+ <div class="looks">${v.looks.map((l,i)=>`<div class="look">${inp(`vision.looks.${i}.el`,l.el,'','Heading')}<textarea data-k="vision.looks.${i}.text" aria-label="Details" rows="4">${esc(l.text)}</textarea></div>`).join('')}</div></div></section>`}
+function weekend(){return `<section class="band" id="weekend"><div class="wrap"><div class="head"><div><h2>The wedding weekend</h2><p class="lede">Draft times, built around the church's noon to 2 PM ceremony window and Gypsy's 11 PM close plus your after-party hour.</p></div></div>
+ <div class="days">${S.weekend.map((d,di)=>`<div class="day ${d.offset===0?'main':''}"><h3>${esc(d.day)} <small>${esc(dayLabel(d.offset))}</small></h3>${d.items.map((e,i)=>`<div class="ev"><div class="t">${inp(`weekend.${di}.items.${i}.time`,e.time,'','Time')}</div><div class="w"><textarea class="grow" rows="1" data-k="weekend.${di}.items.${i}.what" aria-label="What">${esc(e.what)}</textarea>${inp(`weekend.${di}.items.${i}.where`,e.where,'','Where')}</div>${del(`weekend.${di}.items`,i)}</div>`).join('')}<button class="btn add" data-act="addev" data-d="${di}">Add to ${esc(d.day)}</button></div>`).join('')}</div></div></section>`}
+function bsum(){const t=total(),tg=+S.budget.target||0,left=tg-t,pct=tg?Math.min(100,t/tg*100):0;
+ return `<h2>${money(t)} planned, ${left>=0?money(left)+' under':money(-left)+' over'} the ${money(tg)} cap</h2><div class="meter ${left<0?'over':''}"><i style="width:${pct.toFixed(1)}%"></i></div><div class="mrow"><span>${pct.toFixed(0)}% of budget</span><span>${money(S.budget.items.reduce((s,it)=>s+(it.paid?(+it.actual||est(it)):0),0))} paid so far</span></div>
+ <div class="knobs"><label>Budget cap ($)${inp('budget.target',S.budget.target,'n','Budget cap')}</label><label>Guests${inp('budget.guests',S.budget.guests,'n','Guests')}</label><label>Open bar hours (5 min)${inp('budget.barHours',S.budget.barHours,'n','Bar hours')}</label><label>After-party hours${inp('budget.afterHours',S.budget.afterHours,'n','After-party hours')}</label></div>`}
+function cats(){const sums=CATS.map(c=>[c,S.budget.items.filter(i=>i.cat===c).reduce((s,i)=>s+est(i),0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);const mx=Math.max(1,...sums.map(x=>x[1]));
+ return `<h3 style="margin-bottom:8px">Where the money goes</h3>${sums.map(([c,v])=>`<div class="cat"><span>${esc(c)}</span><div class="bar"><i style="width:${(v/mx*100).toFixed(1)}%"></i></div><b>${money(v)}</b></div>`).join('')}<p class="mrow" style="margin-top:10px"><span>Green figures are worked out from guests and hours. Everything else is a placeholder until quotes come in.</span></p>`}
+function budget(){return `<section class="band" id="budget"><div class="wrap"><div class="bgrid"><div id="bsum">${bsum()}</div><div id="cats">${cats()}</div></div>
+ <div class="scroll"><table class="bt"><thead><tr><th>Item</th><th>Category</th><th class="num">Estimate</th><th class="num">Actual</th><th>Paid</th><th>Note</th><th></th></tr></thead><tbody>${S.budget.items.map((it,i)=>`<tr><td>${inp(`budget.items.${i}.name`,it.name,'','Item')}</td><td>${sel(`budget.items.${i}.cat`,CATS,it.cat)}</td><td class="num">${it.calc&&it.calc!=='venue'?`<span class="calc" data-calc="${i}">${money(est(it))}</span>${it.calc==='perGuest'?`<span class="rate">$${inp(`budget.items.${i}.rate`,it.rate,'n','Per guest')}/guest</span>`:''}`:inp(`budget.items.${i}.est`,it.est,'n','Estimate')}</td><td class="num">${inp(`budget.items.${i}.actual`,it.actual??'','n','Actual')}</td><td class="c">${chk(`budget.items.${i}.paid`,it.paid)}</td><td>${inp(`budget.items.${i}.note`,it.note,'','Note')}</td><td>${del('budget.items',i)}</td></tr>`).join('')}</tbody></table></div><button class="btn add" data-act="addbud">Add budget item</button></div></section>`}
+function timeline(){const done=S.timeline.filter(x=>x.status==='Done').length,n=S.timeline.length;
+ return `<section class="band" id="timeline"><div class="wrap"><div class="head"><div><h2>Planning timeline</h2><p class="lede">From now to the week of, in order.</p></div><label class="toggle"><input type="checkbox" id="openonly" ${openOnly?'checked':''}> Hide finished tasks</label></div>
+ <div class="prog" style="margin-bottom:18px"><div class="meter"><i style="width:${n?(done/n*100).toFixed(1):0}%"></i></div><span>${done} of ${n} done</span></div>
+ <ul class="tl">${S.timeline.map((t,i)=>openOnly&&t.status==='Done'?'':`<li class="${t.status==='Done'?'done':''}"><div class="when">${inp(`timeline.${i}.when`,t.when,'','When')}</div><div class="task">${inp(`timeline.${i}.task`,t.task,'','Task')}${inp(`timeline.${i}.note`,t.note,'','Add a note')}</div>${sel(`timeline.${i}.status`,STATUS,t.status,'pill s-'+slug(t.status))}${del('timeline',i)}</li>`).join('')}</ul><button class="btn add" data-act="addtask">Add task</button></div></section>`}
+function gstats(){const g=S.guests,sum=f=>g.filter(f).reduce((s,x)=>s+(+x.n||0),0);
+ return [[heads(),'listed'],[sum(x=>x.rsvp==='Yes'),'RSVP yes'],[sum(x=>x.fri),'Friday dinner + bonfire'],[sum(x=>x.sun),'Sunday brunch'],[sum(x=>x.hotel),'need a hotel']].map(([v,l])=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`).join('')}
+function grows(){const ql=q.toLowerCase();const rows=S.guests.map((g,i)=>[g,i]).filter(([g])=>!ql||[g.name,g.notes,g.group,g.side].join(' ').toLowerCase().includes(ql));
+ if(!rows.length)return `<tr><td colspan="10" class="empty">No guests match.</td></tr>`;
+ return rows.map(([g,i])=>`<tr><td>${inp(`guests.${i}.name`,g.name,'','Name or household')}</td><td>${sel(`guests.${i}.side`,SIDES,g.side)}</td><td>${sel(`guests.${i}.group`,GROUPS,g.group)}</td><td class="num" style="width:4.5em">${inp(`guests.${i}.n`,g.n??'','n','#')}</td><td>${sel(`guests.${i}.rsvp`,RSVP,g.rsvp,'pill s-'+slug(g.rsvp))}</td><td class="c">${chk(`guests.${i}.hotel`,g.hotel)}</td><td class="c">${chk(`guests.${i}.fri`,g.fri)}</td><td class="c">${chk(`guests.${i}.sun`,g.sun)}</td><td>${inp(`guests.${i}.notes`,g.notes,'','Notes')}</td><td>${del('guests',i)}</td></tr>`).join('')}
+function guests(){return `<section class="band" id="guests"><div class="wrap"><div class="head"><div><h2>Guest list</h2><p class="lede">One row per person or household. Put the number of people in #.</p></div></div>
+ <div class="stats" id="gstats" style="border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:18px">${gstats()}</div>
+ <div class="gtools"><input id="gq" type="search" placeholder="Search guests" aria-label="Search guests" value="${esc(q)}"><button class="btn" data-act="addguest">Add guest</button></div>
+ <div class="scroll"><table class="gt"><thead><tr><th>Name / household</th><th>Side</th><th>Group</th><th class="num">#</th><th>RSVP</th><th>Hotel</th><th>Fri</th><th>Sun</th><th>Notes</th><th></th></tr></thead><tbody id="grows">${grows()}</tbody></table></div></div></section>`}
+function party(){const col=(side,title,c)=>{const rows=S.party.map((p,i)=>[p,i]).filter(([p])=>p.side===side);return `<div class="side ${c}"><h3>${title} <small>${rows.length}</small></h3>${rows.map(([p,i])=>`<div class="pm">${inp(`party.${i}.name`,p.name,'','Name')}${sel(`party.${i}.role`,ROLES,p.role)}${del('party',i)}</div>`).join('')}<button class="btn add" data-act="addparty" data-side="${side}">Add</button></div>`};
+ return `<section class="band" id="party"><div class="wrap"><div class="head"><div><h2>Wedding party</h2><p class="lede">Steve and John are co-best men. The church also needs at least 2 ushers, lectors and 2 Eucharistic ministers.</p></div></div><div class="sides">${col('her',"Brenna's side",'her')}${col('his',"His side",'his')}${col('bach','Bachelorette crew','bach')}</div></div></section>`}
+function vendors(){return `<section class="band" id="vendors"><div class="wrap"><div class="head"><div><h2>Vendors</h2><p class="lede">Mostly from Gypsy's preferred list. Change the status as you reach out.</p></div><button class="btn" data-act="addvendor">Add vendor</button></div>
+ <div class="scroll"><table class="vt"><thead><tr><th>Category</th><th>Vendor / options</th><th>Status</th><th>Contact</th><th>Notes</th><th></th></tr></thead><tbody>${S.vendors.map((v,i)=>`<tr><td>${inp(`vendors.${i}.cat`,v.cat,'','Category')}</td><td>${inp(`vendors.${i}.name`,v.name,'','Vendor')}</td><td>${sel(`vendors.${i}.status`,VSTAT,v.status,'pill s-'+slug(v.status))}</td><td>${inp(`vendors.${i}.contact`,v.contact,'','Contact')}</td><td>${inp(`vendors.${i}.note`,v.note,'','Notes')}</td><td>${del('vendors',i)}</td></tr>`).join('')}</tbody></table></div></div></section>`}
+function notes(){return `<section class="band" id="notes"><div class="wrap"><div class="head"><div><h2>Need-to-know notes</h2><p class="lede">Rules and prices from St. Francis Xavier and Gypsy's venue guides.</p></div><button class="btn" data-act="addnote">Add note</button></div>
+ <div class="notes">${S.notes.map((n,i)=>`<div class="note">${inp(`notes.${i}.topic`,n.topic,'','Topic')}${del('notes',i)}<textarea data-k="notes.${i}.detail" aria-label="Detail" rows="4">${esc(n.detail)}</textarea></div>`).join('')}</div></div></section>`}
+function render(){const y=window.scrollY;document.body.classList.add('static');app.innerHTML=nav()+hero()+vision()+weekend()+budget()+timeline()+guests()+party()+vendors()+notes()+`<footer>Planned with love, for a snowy December weekend up north.</footer>`;app.querySelectorAll('input:not(#gq):not(#openonly),select,textarea').forEach(e=>{e.disabled=true;if(e.dataset.t==='n'&&e.value&&e.closest('.bt')&&!e.closest('.rate'))e.value=money(+e.value);if(e.tagName==='INPUT'&&e.type!=='checkbox'&&!e.value)e.style.display='none'});window.scrollTo(0,y)}
+function live(){const s=document.getElementById('stats');if(s)s.innerHTML=stats();const b=document.getElementById('bsum');if(b){const f=document.activeElement,k=f?.dataset?.k;b.innerHTML=bsum();if(k){const n=b.querySelector(`[data-k="${k}"]`);if(n){n.focus();const L=n.value.length;try{n.setSelectionRange(L,L)}catch(e){}}}}const c=document.getElementById('cats');if(c)c.innerHTML=cats();document.querySelectorAll('[data-calc]').forEach(el=>el.textContent=money(est(S.budget.items[+el.dataset.calc])));const g=document.getElementById('gstats');if(g)g.innerHTML=gstats();const cd=document.getElementById('cdn');if(cd)cd.textContent=days()}
+const bar=document.createElement('div');bar.className='savebar';bar.hidden=true;document.body.appendChild(bar);
+function showBar(msg,btns){bar.innerHTML=`<span>${esc(msg)}</span>${btns||''}`;bar.hidden=false}
+function markDirty(){dirty=true;showBar(art?'Unsaved changes':"Can't save from this view",art?`<button class="btn" data-act="discard">Discard</button><button class="btn pri" data-act="save">Save</button>`:'')}
+function buildDoc(){const head=HEAD;const C='<'+'/script>';const json=JSON.stringify(S).replace(/</g,'\\u003c');
+ return '<!DOCTYPE html>\n<html lang="en"><head>'+head+'<style id="css">'+CSS+'</style><script id="state" type="application/json">'+json+C+'</head><body><div id="app"></div><script id="main">'+JS+C+'</body></html>'}
+async function save(){if(!art)return;S.info.saved=new Date().toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit'});showBar('Saving…');try{await art.publish(buildDoc());dirty=false;showBar('Saved');setTimeout(()=>{if(!dirty)bar.hidden=true},2000)}catch(e){const m=String(e?.code||e?.message||e);showBar(/conflict/i.test(m)?'Someone saved a newer version; reloading it.':/not_granted|not_writer/.test(m)?'This view is read-only.':'Couldn’t save. Try again.',/conflict|not_/.test(m)?'':`<button class="btn pri" data-act="save">Retry</button>`)}}
+function addTo(list,item){get(list).push(item);markDirty();render()}
+app.addEventListener('input',e=>{const t=e.target;if(t.id==='gq'){q=t.value;document.getElementById('grows').innerHTML=grows();return}const k=t.dataset.k;if(!k||t.type==='checkbox'||t.tagName==='SELECT')return;let v=t.value;if(t.dataset.t==='n')v=v===''?null:(isNaN(+v.replace(/[$,]/g,''))?get(k):+v.replace(/[$,]/g,''));setp(k,v);markDirty();live()});
+app.addEventListener('change',e=>{const t=e.target;if(t.id==='openonly'){openOnly=t.checked;render();return}if(t.id==='up'){upload([...t.files]);return}const k=t.dataset.k;if(!k)return;if(t.type==='checkbox')setp(k,t.checked);else if(t.tagName==='SELECT')setp(k,t.value);else return;markDirty();render()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
+ if(a==='save')return save();if(a==='discard'){location.reload();return}
+ if(a==='undo'&&undo){get(undo.l).splice(undo.i,0,undo.item);undo=null;markDirty();render();return}
+ if(a==='del'){const l=b.dataset.list,i=+b.dataset.i;const item=get(l).splice(i,1)[0];undo={l,i,item};render();dirty=true;showBar('Removed',`<button class="btn" data-act="undo">Undo</button>`+(art?`<button class="btn pri" data-act="save">Save</button>`:''));return}
+ if(a==='gal'){const g=document.getElementById('gal');g.scrollBy({left:(+b.dataset.d)*g.clientWidth*.8,behavior:'smooth'});return}
+ if(a==='addev')return addTo(`weekend.${b.dataset.d}.items`,{time:'',what:'New plan',where:''});
+ if(a==='addbud')return addTo('budget.items',{name:'New item',cat:'Party extras',est:0,actual:null,paid:false,note:''});
+ if(a==='addtask')return addTo('timeline',{when:'',task:'New task',status:'To do',note:''});
+ if(a==='addguest'){q='';return addTo('guests',{name:'New guest',side:'Bride',group:'Friends',n:1,rsvp:'Not sent',hotel:false,fri:false,sun:false,addr:'',contact:'',notes:''})}
+ if(a==='addparty')return addTo('party',{name:'New name',role:b.dataset.side==='his'?'Groomsman':b.dataset.side==='bach'?'Bachelorette guest':'Bridesmaid',side:b.dataset.side});
+ if(a==='addvendor')return addTo('vendors',{cat:'New category',name:'',status:'Not contacted',contact:'',note:''});
+ if(a==='addnote')return addTo('notes',{topic:'New note',detail:''});
+});
+document.addEventListener('keydown',e=>{if(e.target.id==='gal'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.target.scrollBy({left:(e.key==='ArrowRight'?1:-1)*e.target.clientWidth*.8,behavior:'smooth'})}});
+async function upload(files){if(!assets||!files.length)return;showBar('Uploading '+files.length+' photo'+(files.length>1?'s':'')+'…');for(const f of files){try{const r=await assets.upload(f);if(r&&r.url)S.inspo.push({url:String(r.url),caption:f.name.replace(/\.[^.]+$/,'')})}catch(e){}}render();markDirty()}
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{S=d;render()}).catch(()=>{app.innerHTML='<p class="empty band">Couldn\u2019t load the wedding details (data.json).</p>'});
+}
+</script></body></html>

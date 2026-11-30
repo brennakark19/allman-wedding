@@ -1,0 +1,1142 @@
+{
+ "info": {
+  "date": "2028-12-09",
+  "dateNote": "Leaning toward the second or third weekend of December (Dec 8/9 or 15/16) for the best shot at snow. Waiting on Gypsy and St. Francis Xavier to confirm."
+ },
+ "vision": {
+  "summary": "An elegant snowy-night wedding: a candlelit Christmas ceremony in a red-brick church, then a warm, glowing party under string lights at Gypsy, finished with a midnight sparkler exit in the snow.",
+  "palette": [
+   {
+    "name": "Ivory",
+    "hex": "#f4efe6"
+   },
+   {
+    "name": "Burgundy velvet",
+    "hex": "#6e1a28"
+   },
+   {
+    "name": "Evergreen",
+    "hex": "#1f4434"
+   },
+   {
+    "name": "Candlelight gold",
+    "hex": "#c49a45"
+   },
+   {
+    "name": "Black + white accents",
+    "hex": "#1b1b1d"
+   }
+  ],
+  "looks": [
+   {
+    "el": "Ceremony",
+    "text": "Snowy red-brick church at dusk with glowing windows. Inside: candles in glass hurricanes, wreaths with burgundy velvet bows, evergreen trees by the altar. (SFX: no aisle runner, petals or unity candle; ask about aisle candles + what Advent decor is up.)"
+   },
+   {
+    "el": "Reception",
+    "text": "Gypsy's wood-beam hall with a canopy of string lights, Christmas trees and wreaths, ivory linens with burgundy napkins, minimal baby's breath and pillar candles."
+   },
+   {
+    "el": "Her looks",
+    "text": "Ceremony: strapless ivory corset ball gown with a long-sleeve, high-neck lace bolero (modest for Mass, warm for photos). Party: short ivory dress with feather cuffs + hem and platform heels."
+   },
+   {
+    "el": "His look",
+    "text": "Ivory dinner jacket for the reception."
+   },
+   {
+    "el": "Party",
+    "text": "Live band, spiked hot cocoa bar with Gypsy bourbon + rum, late-night food at 10:30, one-hour after-party, then a midnight sparkler exit with personalized blankets."
+   },
+   {
+    "el": "The weekend",
+    "text": "Friday pizza + welcome bonfire at the Bay Harbor house, Sunday 'First Chair' brunch (Mom cooking), then everyone hits the slopes. Matching embroidered snowboard jackets: his black, hers ivory."
+   }
+  ]
+ },
+ "inspo": [
+  {
+   "url": "images/02-snowy-church.jpg",
+   "caption": "Snowy church at dusk"
+  },
+  {
+   "url": "images/06-church-interior.jpg",
+   "caption": "Candlelit church interior"
+  },
+  {
+   "url": "images/07-reception-lights.jpg",
+   "caption": "Reception under string lights"
+  },
+  {
+   "url": "images/08-sparkler-exit.jpg",
+   "caption": "Midnight sparkler exit"
+  },
+  {
+   "url": "images/09-sparkler-dip-kiss.jpg",
+   "caption": "Sparkler tunnel dip kiss"
+  },
+  {
+   "url": "images/04-ceremony-gown.jpg",
+   "caption": "Ceremony gown + lace bolero"
+  },
+  {
+   "url": "images/05-feather-dress.jpg",
+   "caption": "Feather party dress"
+  },
+  {
+   "url": "images/03-snowboard-jackets.jpg",
+   "caption": "Day-after snowboard jackets"
+  },
+  {
+   "url": "images/01-ring.jpg",
+   "caption": "The ring"
+  }
+ ],
+ "weekend": [
+  {
+   "day": "Friday",
+   "offset": -1,
+   "items": [
+    {
+     "time": "4:00 PM",
+     "what": "Ceremony rehearsal",
+     "where": "St. Francis Xavier, Petoskey"
+    },
+    {
+     "time": "6:00 PM",
+     "what": "Rehearsal dinner: pizza from his favorite spot",
+     "where": "Bay Harbor house"
+    },
+    {
+     "time": "8:00 PM",
+     "what": "Welcome bonfire for everyone: s'mores, hot cider",
+     "where": "Bay Harbor house"
+    }
+   ]
+  },
+  {
+   "day": "Saturday",
+   "offset": 0,
+   "items": [
+    {
+     "time": "9:00 AM",
+     "what": "Getting ready",
+     "where": "Gypsy bridal suite + upstairs condo"
+    },
+    {
+     "time": "1:00 PM",
+     "what": "Ceremony (Mass, about 1 hour)",
+     "where": "St. Francis Xavier, Petoskey"
+    },
+    {
+     "time": "3:00 PM",
+     "what": "Shuttle to Gypsy, snowy photos",
+     "where": "Petoskey to Bay Harbor"
+    },
+    {
+     "time": "5:00 PM",
+     "what": "Reception, buffet dinner, live band",
+     "where": "Gypsy Distillery"
+    },
+    {
+     "time": "10:30 PM",
+     "what": "Late-night food + spiked hot cocoa bar",
+     "where": "Gypsy Distillery"
+    },
+    {
+     "time": "11:00 PM",
+     "what": "After-party hour",
+     "where": "Gypsy Distillery"
+    },
+    {
+     "time": "11:59 PM",
+     "what": "Sparkler exit in the snow, blankets at the door",
+     "where": "Outside Gypsy"
+    }
+   ]
+  },
+  {
+   "day": "Sunday",
+   "offset": 1,
+   "items": [
+    {
+     "time": "10:00 AM",
+     "what": "First Chair brunch (Mom cooking)",
+     "where": "Bay Harbor house"
+    },
+    {
+     "time": "12:30 PM",
+     "what": "Snowboard + ski day in the custom jackets",
+     "where": "The slopes"
+    }
+   ]
+  }
+ ],
+ "budget": {
+  "target": 80000,
+  "guests": 200,
+  "barHours": 5,
+  "afterHours": 1,
+  "items": [
+   {
+    "name": "Gypsy: The Distillery full venue (Nov to Apr rate)",
+    "cat": "Venue & bar",
+    "calc": "venue",
+    "est": 7000,
+    "actual": null,
+    "paid": false,
+    "note": "Published rate"
+   },
+   {
+    "name": "Gypsy: 18% service fee on venue",
+    "cat": "Venue & bar",
+    "calc": "svc",
+    "est": 0,
+    "actual": null,
+    "paid": false,
+    "note": "Published"
+   },
+   {
+    "name": "Gypsy: open bar ($12/person/hr + 20%)",
+    "cat": "Venue & bar",
+    "calc": "bar",
+    "est": 0,
+    "actual": null,
+    "paid": false,
+    "note": "Published; 5 hr minimum"
+   },
+   {
+    "name": "After-party: Gypsy extension",
+    "cat": "Venue & bar",
+    "calc": "apVenue",
+    "est": 0,
+    "actual": null,
+    "paid": false,
+    "note": "$500 per hour past 11 PM"
+   },
+   {
+    "name": "After-party: extra open bar",
+    "cat": "Venue & bar",
+    "calc": "apBar",
+    "est": 0,
+    "actual": null,
+    "paid": false,
+    "note": ""
+   },
+   {
+    "name": "Catering: buffet",
+    "cat": "Food",
+    "calc": "perGuest",
+    "rate": 85,
+    "est": 0,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder; get Vernales + Sweetwater quotes"
+   },
+   {
+    "name": "Late-night food",
+    "cat": "Food",
+    "calc": "perGuest",
+    "rate": 12,
+    "est": 0,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Cake / desserts",
+    "cat": "Food",
+    "est": 1200,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Live band",
+    "cat": "Music & photo",
+    "est": 6000,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder; Petoskey bands list ~$3,000 to $6,500 starting"
+   },
+   {
+    "name": "Photographer",
+    "cat": "Music & photo",
+    "est": 5000,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Florals: minimal, mostly baby's breath",
+    "cat": "Decor & flowers",
+    "est": 2000,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Linens + decor rentals",
+    "cat": "Decor & flowers",
+    "est": 2500,
+    "actual": null,
+    "paid": false,
+    "note": "Not included at Gypsy"
+   },
+   {
+    "name": "Christmas trees, wreaths + velvet bows",
+    "cat": "Decor & flowers",
+    "est": 1500,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Candles (pillars + hurricanes)",
+    "cat": "Decor & flowers",
+    "est": 600,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Dress + suits",
+    "cat": "Attire & rings",
+    "est": 4000,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Wedding bands",
+    "cat": "Attire & rings",
+    "est": 2000,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Feather reception dress + platforms",
+    "cat": "Attire & rings",
+    "est": 500,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Embroidered snowboard jackets",
+    "cat": "Attire & rings",
+    "est": 400,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Personalized blankets (100)",
+    "cat": "Party extras",
+    "est": 2000,
+    "actual": null,
+    "paid": false,
+    "note": "~$20 each, for the sparkler crowd"
+   },
+   {
+    "name": "Spiked hot cocoa bar",
+    "cat": "Party extras",
+    "est": 400,
+    "actual": null,
+    "paid": false,
+    "note": "Ask if it can be one of Gypsy's craft cocktails"
+   },
+   {
+    "name": "Midnight sparklers (36 in. smokeless)",
+    "cat": "Party extras",
+    "est": 250,
+    "actual": null,
+    "paid": false,
+    "note": "Confirm Gypsy allows them"
+   },
+   {
+    "name": "Snowboard guest book + paint pens",
+    "cat": "Party extras",
+    "est": 250,
+    "actual": null,
+    "paid": false,
+    "note": ""
+   },
+   {
+    "name": "Guest shuttle",
+    "cat": "Weekend events",
+    "est": 1500,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Friday pizza dinner + welcome bonfire",
+    "cat": "Weekend events",
+    "est": 800,
+    "actual": null,
+    "paid": false,
+    "note": "Bay Harbor house"
+   },
+   {
+    "name": "Sunday First Chair brunch",
+    "cat": "Weekend events",
+    "est": 300,
+    "actual": null,
+    "paid": false,
+    "note": "Mom cooking; groceries"
+   },
+   {
+    "name": "St. Francis Xavier fee (part-time parishioner)",
+    "cat": "Church & planning",
+    "est": 850,
+    "actual": null,
+    "paid": false,
+    "note": "Published; destination rate is $2,000"
+   },
+   {
+    "name": "Marriage prep",
+    "cat": "Church & planning",
+    "est": 150,
+    "actual": null,
+    "paid": false,
+    "note": "Published"
+   },
+   {
+    "name": "Day-of coordinator",
+    "cat": "Church & planning",
+    "est": 2000,
+    "actual": null,
+    "paid": false,
+    "note": "Placeholder"
+   },
+   {
+    "name": "Wedding website domain",
+    "cat": "Church & planning",
+    "est": 100,
+    "actual": null,
+    "paid": false,
+    "note": ""
+   }
+  ]
+ },
+ "timeline": [
+  {
+   "when": "Nov 2026",
+   "task": "Reply to Kaeli at Gypsy with dates and vision",
+   "status": "Done",
+   "note": "Asked about Dec 8/9 and 15/16, 2028"
+  },
+  {
+   "when": "Nov 2026",
+   "task": "Set budget ($80k) and guest count (200)",
+   "status": "Done",
+   "note": ""
+  },
+  {
+   "when": "Dec 2026",
+   "task": "Get Gypsy's answer: how far ahead they book, deposit, contract",
+   "status": "Waiting",
+   "note": "The Distillery is the December space; Conservatory is May to Nov only"
+  },
+  {
+   "when": "Early 2027",
+   "task": "Tour Gypsy or call Kaeli",
+   "status": "To do",
+   "note": "Ask: sparklers allowed? Spiked cocoa as a craft cocktail? Indoor ceremony backup, bridal suite + condo, does 200 seated leave room to dance?"
+  },
+  {
+   "when": "Early 2027",
+   "task": "Call St. Francis Xavier parish office",
+   "status": "To do",
+   "note": "(231) 348-2210. How early can a Dec 2028 date be held? Any Advent rules?"
+  },
+  {
+   "when": "Early 2027",
+   "task": "Register as part-time parishioners at SFX",
+   "status": "To do",
+   "note": "Priority booking + $850 fee instead of $2,000"
+  },
+  {
+   "when": "Fall 2027",
+   "task": "Get engaged",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Fall 2027",
+   "task": "Sign Gypsy contract + pay deposit",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Dec 2027",
+   "task": "Set church date + pay parish fee",
+   "status": "To do",
+   "note": "Ceremony between noon and 2 PM; Saturdays out by 4 PM"
+  },
+  {
+   "when": "Winter 2028",
+   "task": "Book photographer",
+   "status": "To do",
+   "note": "Church allows one professional photographer"
+  },
+  {
+   "when": "Winter 2028",
+   "task": "Book buffet caterer",
+   "status": "To do",
+   "note": "Vernales, Sweetwater, Wine Guys, Crow's Nest, Small Batch"
+  },
+  {
+   "when": "Winter 2028",
+   "task": "Book day-of coordinator",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Spring 2028",
+   "task": "Book live band, florist (baby's breath), desserts",
+   "status": "To do",
+   "note": "Ask the band about after-party hour rates"
+  },
+  {
+   "when": "Spring 2028",
+   "task": "Reserve hotel blocks",
+   "status": "To do",
+   "note": "Village Suites Bay Harbor, Courtyard Petoskey, Holiday Inn Petoskey"
+  },
+  {
+   "when": "Spring 2028",
+   "task": "Launch wedding website + save-the-dates",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Spring 2028",
+   "task": "Dress shopping: gown + bolero, feather party dress",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "By Jun 2028",
+   "task": "Meet the pastor + start marriage prep",
+   "status": "To do",
+   "note": "Required 6 to 12 months ahead. Bring baptismal records"
+  },
+  {
+   "when": "Summer 2028",
+   "task": "Book linens + decor rentals",
+   "status": "To do",
+   "note": "Ivory linens, burgundy napkins"
+  },
+  {
+   "when": "Summer 2028",
+   "task": "Book guest shuttle",
+   "status": "To do",
+   "note": "Sunset Premier or Mackinaw Shuttle"
+  },
+  {
+   "when": "Summer 2028",
+   "task": "Order 100 personalized blankets + snowboard jackets",
+   "status": "To do",
+   "note": "Custom orders take weeks"
+  },
+  {
+   "when": "Summer 2028",
+   "task": "Buy plain snowboard + paint pens for the guest book",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Sep 2028",
+   "task": "Return SFX pink checklist, then meet Director of Music",
+   "status": "To do",
+   "note": "Liturgical music only"
+  },
+  {
+   "when": "Sep 2028",
+   "task": "Pick lectors, 2 Eucharistic ministers, 2+ ushers",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Oct 2028",
+   "task": "Send website invites + open RSVPs",
+   "status": "To do",
+   "note": "RSVP deadline about 4 weeks out"
+  },
+  {
+   "when": "Fall 2028",
+   "task": "Book late-night food, buy sparklers, plan cocoa bar",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Fall 2028",
+   "task": "Plan Friday pizza + bonfire and Sunday brunch",
+   "status": "To do",
+   "note": "Order from his favorite pizza place; Mom cooking brunch"
+  },
+  {
+   "when": "Nov 2028",
+   "task": "Get marriage license (Emmet County clerk)",
+   "status": "To do",
+   "note": "Check waiting period"
+  },
+  {
+   "when": "Nov 2028",
+   "task": "Final headcount to caterer + Gypsy",
+   "status": "To do",
+   "note": ""
+  },
+  {
+   "when": "Wedding week",
+   "task": "Bring marriage license to the parish office",
+   "status": "To do",
+   "note": "At least 2 days before"
+  }
+ ],
+ "guests": [
+  {
+   "name": "The Kark house (Mom)",
+   "side": "Bride",
+   "group": "Family",
+   "n": null,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Fill in # people"
+  },
+  {
+   "name": "The Allman house (his parents)",
+   "side": "Groom",
+   "group": "Family",
+   "n": 2,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": ""
+  },
+  {
+   "name": "Delaney Wheaton",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Maid of Honor"
+  },
+  {
+   "name": "Ari Adams",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Josie Pachla",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Lauren Abdou",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Allisa Kark",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Lauren Begien",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Sydney Butler",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Laci Brown",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Alyssa Cooper",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Scott",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Groomsman"
+  },
+  {
+   "name": "Dillon",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Groomsman"
+  },
+  {
+   "name": "Sam",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Groomsman"
+  },
+  {
+   "name": "Steve",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Best Man"
+  },
+  {
+   "name": "John",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Best Man"
+  },
+  {
+   "name": "Clayton",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Groomsman"
+  },
+  {
+   "name": "Tanner",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Groomsman"
+  },
+  {
+   "name": "Connor",
+   "side": "Groom",
+   "group": "Wedding party",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Groomsman"
+  },
+  {
+   "name": "Anika Ross",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Alexis Butum",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Caroline Dooley",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Kelly Gavagen",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Emma Lau",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Rachel Houpt",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Reagan Valk",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Lauren Saiia",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  }
+ ],
+ "party": [
+  {
+   "name": "Delaney Wheaton",
+   "role": "Maid of Honor",
+   "side": "her"
+  },
+  {
+   "name": "Josie Pachla",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Lauren Abdou",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Allisa Kark",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Ari Adams",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Lauren Begien",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Sydney Butler",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Laci Brown",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Alyssa Cooper",
+   "role": "Bridesmaid",
+   "side": "her"
+  },
+  {
+   "name": "Steve",
+   "role": "Best Man",
+   "side": "his"
+  },
+  {
+   "name": "John",
+   "role": "Best Man",
+   "side": "his"
+  },
+  {
+   "name": "Scott",
+   "role": "Groomsman",
+   "side": "his"
+  },
+  {
+   "name": "Dillon",
+   "role": "Groomsman",
+   "side": "his"
+  },
+  {
+   "name": "Sam",
+   "role": "Groomsman",
+   "side": "his"
+  },
+  {
+   "name": "Clayton",
+   "role": "Groomsman",
+   "side": "his"
+  },
+  {
+   "name": "Tanner",
+   "role": "Groomsman",
+   "side": "his"
+  },
+  {
+   "name": "Connor",
+   "role": "Groomsman",
+   "side": "his"
+  },
+  {
+   "name": "Anika Ross",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  },
+  {
+   "name": "Alexis Butum",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  },
+  {
+   "name": "Caroline Dooley",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  },
+  {
+   "name": "Kelly Gavagen",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  },
+  {
+   "name": "Emma Lau",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  },
+  {
+   "name": "Rachel Houpt",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  },
+  {
+   "name": "Reagan Valk",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  },
+  {
+   "name": "Lauren Saiia",
+   "role": "Bachelorette guest",
+   "side": "bach"
+  }
+ ],
+ "vendors": [
+  {
+   "cat": "Reception venue",
+   "name": "Gypsy Distillery: The Distillery",
+   "status": "Contacted",
+   "contact": "Kaeli Stolt, events@highfivespirits.com, 231-675-7899",
+   "note": "Seats 225"
+  },
+  {
+   "cat": "Ceremony",
+   "name": "St. Francis Xavier, Petoskey",
+   "status": "Not contacted",
+   "contact": "(231) 348-2210, church@petoskeysfx.org, 513 Howard St",
+   "note": "Ceremonies noon to 2 PM"
+  },
+  {
+   "cat": "Catering (buffet)",
+   "name": "Vernales, Sweetwater Catering Co., Wine Guys Group, Crow's Nest, Small Batch at the Cupola",
+   "status": "Not contacted",
+   "contact": "",
+   "note": "Gypsy preferred list"
+  },
+  {
+   "cat": "Live band",
+   "name": "Louis Pettinelli Entertainment, Bluewater Kings Band, SpaceCat",
+   "status": "Not contacted",
+   "contact": "",
+   "note": "Starting prices about $3,000 to $6,500"
+  },
+  {
+   "cat": "Day-of coordinator",
+   "name": "Elsilu, Social Hall Events, Paper Hat Weddings, Gather Together",
+   "status": "Not contacted",
+   "contact": "Gather Together: 231-329-2171",
+   "note": ""
+  },
+  {
+   "cat": "Photographer",
+   "name": "Stephanie Baker, Kay Marie, Matte by Molly, Rachel Gabrielse, Rose Photo, Anna Lynn Studios",
+   "status": "Not contacted",
+   "contact": "",
+   "note": ""
+  },
+  {
+   "cat": "Ceremony music",
+   "name": "SFX organist + cantor (included in fee)",
+   "status": "Not contacted",
+   "contact": "",
+   "note": "Guest musicians need the Director of Music's OK"
+  },
+  {
+   "cat": "Florals",
+   "name": "BLOOM Floral Design, Pachamama, AR Pontius, Sweetwater Floral, Open Sky Organic Farm",
+   "status": "Not contacted",
+   "contact": "",
+   "note": "Minimal, baby's breath"
+  },
+  {
+   "cat": "Desserts",
+   "name": "Simply Sweet by Jessica, Krazy Kake A Holics, Pistachio Pastry Shop, JoJo's Cookie Co.",
+   "status": "Not contacted",
+   "contact": "",
+   "note": ""
+  },
+  {
+   "cat": "Rentals",
+   "name": "Event Theory, Timeless Event Rentals, Taylor Rental",
+   "status": "Not contacted",
+   "contact": "",
+   "note": "Linens + decor"
+  },
+  {
+   "cat": "Shuttle",
+   "name": "Sunset Premier Shuttle, Mackinaw Shuttle Service",
+   "status": "Not contacted",
+   "contact": "",
+   "note": "Church to Gypsy"
+  },
+  {
+   "cat": "Hotels",
+   "name": "Village Suites Bay Harbor, Courtyard Petoskey, Holiday Inn & Suites Petoskey",
+   "status": "Not contacted",
+   "contact": "",
+   "note": "Room blocks"
+  }
+ ],
+ "notes": [
+  {
+   "topic": "Gypsy: which space",
+   "detail": "The Distillery (full venue). The Conservatory is open May to November only, so it isn't an option in December."
+  },
+  {
+   "topic": "Gypsy: December pricing",
+   "detail": "$7,000 Nov to Apr (vs $14,000 May to Oct) + 18% service fee. Open bar required: $12/person/hr + 20% gratuity, 5 hr minimum. Extensions $500/hr."
+  },
+  {
+   "topic": "Gypsy: included",
+   "detail": "Tables + chairs, outdoor ceremony option, bridal suite, private lounge, 360 bar, pool + darts, 7 AM to 11 PM. Getting ready: Private Lounge + 2-bedroom condo upstairs. Not included: catering, linens, decor."
+  },
+  {
+   "topic": "SFX: eligibility",
+   "detail": "Need a connection to the parish (registered full or part-time, or roots there). Both partners must be practicing Catholics; Catholics from another parish need a letter from their pastor."
+  },
+  {
+   "topic": "SFX: scheduling",
+   "detail": "Set the date about a year ahead. Ceremonies noon to 2 PM, no Sundays, Saturdays out by 4 PM. Advent rules aren't listed: ask."
+  },
+  {
+   "topic": "SFX: prep, fees, license",
+   "detail": "Meet the pastor 6 to 12 months ahead; prep $150. Fees: parishioner $650, part-time $850, destination $2,000. Bring the marriage license to the office at least 2 days before."
+  },
+  {
+   "topic": "SFX: rules",
+   "detail": "No aisle runners, petals, unity candles or throwing rice/birdseed. One professional photographer. Liturgical music only. 2+ ushers; 2 Eucharistic ministers for a Mass. Modest dress."
+  }
+ ]
+}
