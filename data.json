@@ -595,10 +595,10 @@
  ],
  "guests": [
   {
-   "name": "The Kark house (Mom)",
+   "name": "The Kark house ",
    "side": "Bride",
    "group": "Family",
-   "n": null,
+   "n": 2,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": true,
@@ -606,7 +606,7 @@
    "notes": "Fill in # people"
   },
   {
-   "name": "The Allman house (his parents)",
+   "name": "The Allman house",
    "side": "Groom",
    "group": "Family",
    "n": 2,
@@ -892,10 +892,10 @@
    "notes": ""
   },
   {
-   "name": "Grant Essig ",
-   "side": "Bride",
-   "group": "Friends",
-   "n": 1,
+   "name": "Essig Family ",
+   "side": "Both",
+   "group": "Family friends",
+   "n": 4,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
