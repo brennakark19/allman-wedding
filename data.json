@@ -941,7 +941,7 @@
    "group": "Friends",
    "n": 5,
    "rsvp": "Not sent",
-   "hotel": false,
+   "hotel": true,
    "fri": false,
    "sun": false,
    "notes": ""
@@ -952,7 +952,7 @@
    "group": "Friends",
    "n": 4,
    "rsvp": "Not sent",
-   "hotel": false,
+   "hotel": true,
    "fri": false,
    "sun": false,
    "notes": ""
