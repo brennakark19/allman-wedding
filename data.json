@@ -1069,7 +1069,7 @@
   },
   {
    "name": "Mills family ",
-   "side": "Bride",
+   "side": "Both",
    "group": "Friends",
    "n": 4,
    "rsvp": "Not sent",
@@ -1105,6 +1105,17 @@
    "side": "Bride",
    "group": "Friends",
    "n": 4,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Friess",
+   "side": "Groom",
+   "group": "Friends",
+   "n": 3,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
