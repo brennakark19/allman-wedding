@@ -1026,8 +1026,19 @@
   {
    "name": "Diprema Family ",
    "side": "Bride",
-   "group": "Friends",
+   "group": "Family friends",
    "n": 4,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "Wheaton family ",
+   "side": "Bride",
+   "group": "Family friends",
+   "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
