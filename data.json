@@ -771,10 +771,10 @@
    "notes": "Best Man"
   },
   {
-   "name": "Clayton",
+   "name": "Clayton +1",
    "side": "Groom",
    "group": "Wedding party",
-   "n": 1,
+   "n": 2,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": true,
@@ -782,10 +782,10 @@
    "notes": "Groomsman"
   },
   {
-   "name": "Tanner",
+   "name": "Tanner +1",
    "side": "Groom",
    "group": "Wedding party",
-   "n": 1,
+   "n": 2,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": true,
@@ -793,10 +793,10 @@
    "notes": "Groomsman"
   },
   {
-   "name": "Connor",
+   "name": "Connor +1",
    "side": "Groom",
    "group": "Wedding party",
-   "n": 1,
+   "n": 2,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": true,
@@ -826,7 +826,7 @@
    "notes": ""
   },
   {
-   "name": "Caroline Dooley",
+   "name": "Caroline Dooley ",
    "side": "Bride",
    "group": "Friends",
    "n": 1,
@@ -892,10 +892,10 @@
    "notes": ""
   },
   {
-   "name": "Essig Family plus ones",
+   "name": "Essig Family ",
    "side": "Both",
    "group": "Family friends",
-   "n": 6,
+   "n": 4,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
@@ -972,7 +972,7 @@
    "name": "Abdou Family ",
    "side": "Bride",
    "group": "Friends",
-   "n": 3,
+   "n": 4,
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
