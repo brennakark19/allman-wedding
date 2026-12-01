@@ -1011,6 +1011,17 @@
    "fri": false,
    "sun": true,
    "notes": "Engineering "
+  },
+  {
+   "name": "Begien Family ",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 3,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
   }
  ],
  "party": [
