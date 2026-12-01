@@ -672,7 +672,18 @@
    "notes": "Bridesmaid"
   },
   {
-   "name": "Lauren Begien",
+   "name": "Lauren Begien +1",
+   "side": "Bride",
+   "group": "Wedding party",
+   "n": 2,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": true,
+   "sun": true,
+   "notes": "Bridesmaid"
+  },
+  {
+   "name": "Sydney Butler +1",
    "side": "Bride",
    "group": "Wedding party",
    "n": 1,
@@ -683,7 +694,7 @@
    "notes": "Bridesmaid"
   },
   {
-   "name": "Sydney Butler",
+   "name": "Laci Brown +1",
    "side": "Bride",
    "group": "Wedding party",
    "n": 1,
@@ -694,18 +705,7 @@
    "notes": "Bridesmaid"
   },
   {
-   "name": "Laci Brown",
-   "side": "Bride",
-   "group": "Wedding party",
-   "n": 1,
-   "rsvp": "Not sent",
-   "hotel": false,
-   "fri": true,
-   "sun": true,
-   "notes": "Bridesmaid"
-  },
-  {
-   "name": "Alyssa Cooper",
+   "name": "Alyssa Cooper +1",
    "side": "Bride",
    "group": "Wedding party",
    "n": 1,
