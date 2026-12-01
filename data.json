@@ -810,8 +810,8 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": false,
-   "sun": false,
+   "fri": true,
+   "sun": true,
    "notes": ""
   },
   {
@@ -821,8 +821,8 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": false,
-   "sun": false,
+   "fri": true,
+   "sun": true,
    "notes": ""
   },
   {
@@ -833,7 +833,7 @@
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
-   "sun": false,
+   "sun": true,
    "notes": ""
   },
   {
@@ -844,7 +844,7 @@
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
-   "sun": false,
+   "sun": true,
    "notes": ""
   },
   {
@@ -855,7 +855,7 @@
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
-   "sun": false,
+   "sun": true,
    "notes": ""
   },
   {
@@ -866,7 +866,7 @@
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
-   "sun": false,
+   "sun": true,
    "notes": ""
   },
   {
@@ -877,7 +877,7 @@
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
-   "sun": false,
+   "sun": true,
    "notes": ""
   },
   {
@@ -888,7 +888,7 @@
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
-   "sun": false,
+   "sun": true,
    "notes": ""
   },
   {
@@ -898,7 +898,7 @@
    "n": 4,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
+   "fri": false,
    "sun": true,
    "notes": ""
   },
@@ -909,7 +909,7 @@
    "n": 3,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
+   "fri": false,
    "sun": true,
    "notes": ""
   },
@@ -964,8 +964,8 @@
    "n": 2,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
-   "sun": true,
+   "fri": false,
+   "sun": false,
    "notes": ""
   },
   {
@@ -975,8 +975,8 @@
    "n": 4,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
-   "sun": true,
+   "fri": false,
+   "sun": false,
    "notes": ""
   },
   {
@@ -997,7 +997,7 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
+   "fri": false,
    "sun": true,
    "notes": "Engineering "
   },
@@ -1008,7 +1008,7 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
+   "fri": false,
    "sun": true,
    "notes": "Engineering "
   }
