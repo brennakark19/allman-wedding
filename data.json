@@ -978,6 +978,28 @@
    "fri": false,
    "sun": false,
    "notes": ""
+  },
+  {
+   "name": "Kory Family ",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 3,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
+  },
+  {
+   "name": "New guest",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
   }
  ],
  "party": [
