@@ -997,8 +997,8 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": false,
-   "sun": false,
+   "fri": true,
+   "sun": true,
    "notes": "Engineering "
   },
   {
@@ -1008,8 +1008,8 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": false,
-   "sun": false,
+   "fri": true,
+   "sun": true,
    "notes": "Engineering "
   }
  ],
