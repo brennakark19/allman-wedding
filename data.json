@@ -810,7 +810,7 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
+   "fri": false,
    "sun": true,
    "notes": ""
   },
@@ -821,7 +821,7 @@
    "n": 1,
    "rsvp": "Not sent",
    "hotel": false,
-   "fri": true,
+   "fri": false,
    "sun": true,
    "notes": ""
   },
