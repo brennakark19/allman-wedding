@@ -1000,6 +1000,17 @@
    "fri": false,
    "sun": false,
    "notes": ""
+  },
+  {
+   "name": "Grace ",
+   "side": "Bride",
+   "group": "Friends",
+   "n": 1,
+   "rsvp": "Not sent",
+   "hotel": false,
+   "fri": false,
+   "sun": false,
+   "notes": ""
   }
  ],
  "party": [
