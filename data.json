@@ -1152,7 +1152,7 @@
    "rsvp": "Not sent",
    "hotel": false,
    "fri": false,
-   "sun": false,
+   "sun": true,
    "notes": ""
   }
  ],
